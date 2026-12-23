@@ -1,0 +1,785 @@
+{
+  "$schema": "https://schema.roastbook.coffee/drinkware/drinkware.schema.v0.6.0.json",
+  "meta": {
+    "licence": "CDLA-Permissive-2.0"
+  },
+  "drinkware": [
+    {
+      "id": "tasting-cup",
+      "name": "Small disposable cup",
+      "aliases": [
+        "Thimble cup",
+        "Sampling cup"
+      ],
+      "description": "A tiny disposable paper cup of about 60 ml, used by street coffee vendors such as Senegal's café Touba sellers.",
+      "material": "paper",
+      "capacity_ml": 60,
+      "dimensions": {
+        "rim_diameter_mm": 50,
+        "base_diameter_mm": 35,
+        "height_mm": 50
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "espresso-cup",
+      "name": "Espresso cup",
+      "aliases": [
+        "Demitasse",
+        "Tazzina",
+        "Mokkatasse",
+        "Chávena de café"
+      ],
+      "description": "Small, thick-walled porcelain cup with a handle and saucer that keeps a short coffee hot.",
+      "material": "porcelain",
+      "capacity_ml": 70,
+      "dimensions": {
+        "rim_diameter_mm": 62,
+        "base_diameter_mm": 38,
+        "height_mm": 55
+      },
+      "profile": "rounded",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "xref": {
+        "wikidata": "Q1040088"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "sini-cup",
+      "name": "Sini",
+      "aliases": [
+        "Cini",
+        "Ethiopian coffee cup"
+      ],
+      "description": "A small thin handleless porcelain cup, slightly larger than a demitasse, used in the Ethiopian and Eritrean coffee ceremony.",
+      "material": "porcelain",
+      "capacity_ml": 70,
+      "dimensions": {
+        "rim_diameter_mm": 75,
+        "base_diameter_mm": 38,
+        "height_mm": 60
+      },
+      "profile": "tulip",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "origin_country_code": "ET",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "fildzan",
+      "name": "Fildžan",
+      "aliases": [
+        "Fildzan",
+        "Filxhan"
+      ],
+      "description": "Small handleless porcelain or ceramic cup used for Bosnian coffee, served with the džezva on a tray.",
+      "material": "porcelain",
+      "capacity_ml": 70,
+      "dimensions": {
+        "rim_diameter_mm": 55,
+        "base_diameter_mm": 35,
+        "height_mm": 50
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "origin_country_code": "BA",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "finjan",
+      "name": "Finjan",
+      "aliases": [
+        "Fenjan",
+        "Arabic coffee cup"
+      ],
+      "description": "A small handleless porcelain cup, often gold-rimmed, for Arabic coffee; filled only about a third at each pour.",
+      "material": "porcelain",
+      "capacity_ml": 80,
+      "dimensions": {
+        "rim_diameter_mm": 63,
+        "base_diameter_mm": 38,
+        "height_mm": 50
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "fincan",
+      "name": "Fincan",
+      "aliases": [
+        "Kahve fincanı",
+        "Turkish coffee cup",
+        "Flitzani"
+      ],
+      "description": "Small porcelain Turkish coffee cup with handle and saucer, sized for one cezve portion with its grounds.",
+      "material": "porcelain",
+      "capacity_ml": 80,
+      "dimensions": {
+        "rim_diameter_mm": 54,
+        "base_diameter_mm": 36,
+        "height_mm": 50
+      },
+      "profile": "tulip",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "origin_country_code": "TR",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "small-coffee-glass",
+      "name": "Small coffee glass",
+      "aliases": [
+        "Vetrino",
+        "Bicchierino da caffè",
+        "Caffeino"
+      ],
+      "description": "Short, thick heat-resistant glass of about 85-100 ml used in Italian bars for the marocchino, espressino and caffè in vetro.",
+      "material": "glass",
+      "capacity_ml": 85,
+      "dimensions": {
+        "rim_diameter_mm": 59,
+        "base_diameter_mm": 45,
+        "height_mm": 71
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": true,
+      "foot": "none",
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "foam-cup",
+      "name": "Foam cup",
+      "aliases": [
+        "Styrofoam cup",
+        "Colada cup"
+      ],
+      "description": "A small expanded-polystyrene cup; a 4 oz size is used for a Cuban colada with tiny plastic cups to share it.",
+      "material": "plastic",
+      "capacity_ml": 118,
+      "dimensions": {
+        "rim_diameter_mm": 69,
+        "base_diameter_mm": 46,
+        "height_mm": 66
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "xref": {
+        "wikidata": "Q21855686"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "gibraltar-glass",
+      "name": "Gibraltar glass",
+      "aliases": [
+        "Cortado glass",
+        "Vaso de cortado"
+      ],
+      "description": "Short, heavy-based paneled glass tumbler used for cortados and other small milk coffees.",
+      "material": "glass",
+      "capacity_ml": 133,
+      "dimensions": {
+        "rim_diameter_mm": 76,
+        "base_diameter_mm": 54,
+        "height_mm": 79
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "origin_country_code": "US",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "davara-tumbler",
+      "name": "Davara and tumbler",
+      "aliases": [
+        "Dabarah set",
+        "Dabara tumbler",
+        "Filter coffee tumbler"
+      ],
+      "description": "A stainless-steel or brass tumbler set inside a wide, low bowl (davara); coffee is poured between the two to cool and froth it.",
+      "material": "metal",
+      "capacity_ml": 150,
+      "dimensions": {
+        "rim_diameter_mm": 70,
+        "base_diameter_mm": 55,
+        "height_mm": 75
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": true,
+      "foot": "none",
+      "origin_country_code": "IN",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "bicerin-glass",
+      "name": "Bicerin glass",
+      "aliases": [
+        "Bicerin",
+        "Bicchierino"
+      ],
+      "description": "Small handleless glass, set on a saucer, in which Turin's bicerin is layered and served.",
+      "material": "glass",
+      "capacity_ml": 150,
+      "dimensions": {
+        "rim_diameter_mm": 65,
+        "base_diameter_mm": 50,
+        "height_mm": 95
+      },
+      "profile": "tulip",
+      "handle": false,
+      "saucer": true,
+      "foot": "foot",
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cocktail-glass",
+      "name": "Cocktail glass",
+      "aliases": [
+        "Coppa Martini",
+        "Martini glass",
+        "Calice"
+      ],
+      "description": "Stemmed glass with a wide conical bowl, chilled for caffè shakerato.",
+      "material": "glass",
+      "capacity_ml": 155,
+      "dimensions": {
+        "rim_diameter_mm": 93,
+        "base_diameter_mm": 12,
+        "height_mm": 157,
+        "stem_height_mm": 75
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "stem",
+      "xref": {
+        "wikidata": "Q1105343"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "small-glass",
+      "name": "Small café glass",
+      "aliases": [
+        "Picardie 16 cl",
+        "Macchiato glass",
+        "Vaso"
+      ],
+      "description": "A small faceted tempered tumbler of about 160 ml, used for layered milk coffees in Ethiopia, Morocco and elsewhere.",
+      "material": "glass",
+      "capacity_ml": 160,
+      "dimensions": {
+        "rim_diameter_mm": 75,
+        "base_diameter_mm": 49,
+        "height_mm": 78
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kopitiam-cup",
+      "name": "Kopitiam cup",
+      "aliases": [
+        "Nanyang cup",
+        "Kopi cup"
+      ],
+      "description": "A thick porcelain cup and saucer, often with green floral prints, used for kopi and teh in Malaysian and Singaporean coffee shops.",
+      "material": "porcelain",
+      "capacity_ml": 160,
+      "dimensions": {
+        "rim_diameter_mm": 70,
+        "base_diameter_mm": 45,
+        "height_mm": 72
+      },
+      "profile": "straight",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cappuccino-cup",
+      "name": "Cappuccino cup",
+      "aliases": [
+        "Tazza da cappuccino",
+        "Melange cup",
+        "Melangetasse"
+      ],
+      "description": "Medium porcelain cup with handle and saucer, wide enough at the rim to hold a dome of milk foam.",
+      "material": "porcelain",
+      "capacity_ml": 180,
+      "dimensions": {
+        "rim_diameter_mm": 87,
+        "base_diameter_mm": 50,
+        "height_mm": 60
+      },
+      "profile": "rounded",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "copo-americano",
+      "name": "Copo americano",
+      "aliases": [
+        "Copo lagoinha",
+        "Americano glass"
+      ],
+      "description": "Brazil's ubiquitous 190 ml faceted glass, used in padarias for pingado, coffee, juice and beer and as a kitchen measure.",
+      "material": "glass",
+      "capacity_ml": 190,
+      "dimensions": {
+        "rim_diameter_mm": 67,
+        "base_diameter_mm": 50,
+        "height_mm": 93
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "origin_country_code": "BR",
+      "xref": {
+        "wikidata": "Q10260407"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "coffee-cup",
+      "name": "Coffee cup",
+      "aliases": [
+        "Kaffeetasse",
+        "Obertasse",
+        "Kaffekopp"
+      ],
+      "description": "Everyday porcelain coffee cup with handle and saucer, taller and narrower than a cappuccino cup, for filter and long coffees.",
+      "material": "porcelain",
+      "capacity_ml": 190,
+      "dimensions": {
+        "rim_diameter_mm": 72,
+        "base_diameter_mm": 50,
+        "height_mm": 73
+      },
+      "profile": "straight",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "xref": {
+        "wikidata": "Q3235198"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "pharisaeer-cup",
+      "name": "Pharisäer cup",
+      "aliases": [
+        "Pharisäertasse",
+        "Pharisäerbecher"
+      ],
+      "description": "Tall, beaker-like porcelain cup with handle and saucer, made for the North Frisian Pharisäer.",
+      "material": "porcelain",
+      "capacity_ml": 200,
+      "dimensions": {
+        "rim_diameter_mm": 80,
+        "base_diameter_mm": 62,
+        "height_mm": 112
+      },
+      "profile": "straight",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "origin_country_code": "DE",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kafi-glass",
+      "name": "Kafi glass",
+      "aliases": [
+        "Kaffeeglas",
+        "Kafi-fertig-Glas"
+      ],
+      "description": "Tall, sturdy Swiss coffee glass of about 2 dl for Kafi fertig, Kafi Luz and Schümli Pflümli.",
+      "material": "glass",
+      "capacity_ml": 200,
+      "dimensions": {
+        "rim_diameter_mm": 65,
+        "base_diameter_mm": 55,
+        "height_mm": 140
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "origin_country_code": "CH",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "hk-milk-tea-cup",
+      "name": "Hong Kong milk tea cup",
+      "aliases": [
+        "Cha chaan teng cup",
+        "Black & White cup"
+      ],
+      "description": "A thick, heavy ceramic cup and saucer used in Hong Kong cha chaan tengs for milk tea, yuenyeung and coffee; the walls keep the drink hot.",
+      "material": "ceramic",
+      "capacity_ml": 220,
+      "dimensions": {
+        "rim_diameter_mm": 70,
+        "base_diameter_mm": 50,
+        "height_mm": 75
+      },
+      "profile": "straight",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "origin_country_code": "HK",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "tumbler",
+      "name": "Tumbler",
+      "aliases": [
+        "Café glass",
+        "Verre",
+        "Vaso"
+      ],
+      "description": "Plain heat-tolerant drinking glass of about 250 ml, used for iced coffees and coffee over ice.",
+      "material": "glass",
+      "capacity_ml": 250,
+      "dimensions": {
+        "rim_diameter_mm": 86,
+        "base_diameter_mm": 62,
+        "height_mm": 90
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "xref": {
+        "wikidata": "Q16180001"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "jarrito-de-barro",
+      "name": "Jarrito de barro",
+      "aliases": [
+        "Jarro de barro",
+        "Clay mug"
+      ],
+      "description": "A small unglazed-outside, glazed-inside Mexican earthenware mug with a handle, used for café de olla and atole.",
+      "material": "earthenware",
+      "capacity_ml": 250,
+      "dimensions": {
+        "rim_diameter_mm": 80,
+        "base_diameter_mm": 60,
+        "height_mm": 95
+      },
+      "profile": "rounded",
+      "handle": true,
+      "saucer": false,
+      "foot": "none",
+      "origin_country_code": "MX",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "einspaenner-glass",
+      "name": "Einspänner glass",
+      "aliases": [
+        "Kaffeeglas mit Henkel",
+        "Henkelglas"
+      ],
+      "description": "Viennese coffee-house glass with a handle, used for the Einspänner, Fiaker and other coffees served in glass.",
+      "material": "glass",
+      "capacity_ml": 250,
+      "dimensions": {
+        "rim_diameter_mm": 73,
+        "base_diameter_mm": 62,
+        "height_mm": 112
+      },
+      "profile": "straight",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "galao-glass",
+      "name": "Galão glass",
+      "aliases": [
+        "Copo de galão",
+        "Copo alto"
+      ],
+      "description": "Tall, narrow, heat-tolerant glass used in Portuguese cafés for the galão.",
+      "material": "glass",
+      "capacity_ml": 250,
+      "dimensions": {
+        "rim_diameter_mm": 65,
+        "base_diameter_mm": 50,
+        "height_mm": 135
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": true,
+      "foot": "none",
+      "origin_country_code": "PT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "irish-coffee-glass",
+      "name": "Irish coffee glass",
+      "aliases": [
+        "Irish coffee mug",
+        "Toddy glass"
+      ],
+      "description": "Heat-proof stemmed glass mug with a handle that shows the dark coffee under its layer of cream.",
+      "material": "glass",
+      "capacity_ml": 251,
+      "dimensions": {
+        "rim_diameter_mm": 79,
+        "base_diameter_mm": 50,
+        "height_mm": 149,
+        "belly_diameter_mm": 82,
+        "stem_height_mm": 45
+      },
+      "profile": "tulip",
+      "handle": true,
+      "saucer": false,
+      "foot": "stem",
+      "xref": {
+        "wikidata": "Q26877108"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "diner-mug",
+      "name": "Diner mug",
+      "aliases": [
+        "Restaurant mug",
+        "Military mug"
+      ],
+      "description": "A heavy vitrified-stoneware mug of about 300 ml with a thick C-handle, used in American diners for bottomless drip coffee.",
+      "material": "ceramic",
+      "capacity_ml": 296,
+      "dimensions": {
+        "rim_diameter_mm": 86,
+        "base_diameter_mm": 86,
+        "height_mm": 98
+      },
+      "profile": "straight",
+      "handle": true,
+      "saucer": false,
+      "foot": "none",
+      "origin_country_code": "US",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "latte-cup",
+      "name": "Latte cup",
+      "aliases": [
+        "Caffellatte cup",
+        "Milchkaffeetasse",
+        "Chávena grande"
+      ],
+      "description": "Large, wide porcelain cup with handle and saucer for milky coffees.",
+      "material": "porcelain",
+      "capacity_ml": 300,
+      "dimensions": {
+        "rim_diameter_mm": 105,
+        "base_diameter_mm": 58,
+        "height_mm": 70
+      },
+      "profile": "rounded",
+      "handle": true,
+      "saucer": true,
+      "foot": "none",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "latte-macchiato-glass",
+      "name": "Latte macchiato glass",
+      "aliases": [
+        "Latte glass"
+      ],
+      "description": "Tall, slightly tapered heat-resistant glass that shows the layers of milk, espresso and foam.",
+      "material": "glass",
+      "capacity_ml": 300,
+      "dimensions": {
+        "rim_diameter_mm": 80,
+        "base_diameter_mm": 54,
+        "height_mm": 148
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ruedesheimer-cup",
+      "name": "Rüdesheimer coffee cup",
+      "aliases": [
+        "Rüdesheimer Kaffeetasse",
+        "Ruedesheimer cup"
+      ],
+      "description": "Tall white porcelain cup with handle and saucer, decorated with a red band of Rhine scenes, made for Rüdesheimer Kaffee.",
+      "material": "porcelain",
+      "capacity_ml": 300,
+      "dimensions": {
+        "rim_diameter_mm": 95,
+        "base_diameter_mm": 60,
+        "height_mm": 115
+      },
+      "profile": "tulip",
+      "handle": true,
+      "saucer": true,
+      "foot": "foot",
+      "origin_country_code": "DE",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kaennchen",
+      "name": "Kännchen",
+      "aliases": [
+        "Kaffeekännchen",
+        "Small coffee pot"
+      ],
+      "description": "Small lidded porcelain coffee pot of about two cups, served with a cup and saucer.",
+      "material": "porcelain",
+      "capacity_ml": 300,
+      "dimensions": {
+        "rim_diameter_mm": 79,
+        "base_diameter_mm": 70,
+        "height_mm": 118
+      },
+      "profile": "straight",
+      "handle": true,
+      "saucer": false,
+      "foot": "none",
+      "origin_country_code": "DE",
+      "xref": {
+        "wikidata": "Q1721055"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "mug",
+      "name": "Mug",
+      "aliases": [
+        "Coffee mug"
+      ],
+      "description": "A straight-sided ceramic cup with a handle and no saucer, typically about 300–350 ml.",
+      "material": "ceramic",
+      "capacity_ml": 325,
+      "dimensions": {
+        "rim_diameter_mm": 82,
+        "base_diameter_mm": 82,
+        "height_mm": 95
+      },
+      "profile": "straight",
+      "handle": true,
+      "saucer": false,
+      "foot": "none",
+      "xref": {
+        "wikidata": "Q386215"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "tall-glass",
+      "name": "Tall glass",
+      "aliases": [
+        "Highball glass",
+        "Cooler glass"
+      ],
+      "description": "A tall narrow tumbler of about 350 ml used for iced coffee drinks.",
+      "material": "glass",
+      "capacity_ml": 355,
+      "dimensions": {
+        "rim_diameter_mm": 79,
+        "base_diameter_mm": 57,
+        "height_mm": 149
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "xref": {
+        "wikidata": "Q2534652"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "paper-cup",
+      "name": "Paper hot cup",
+      "aliases": [
+        "Takeaway cup",
+        "To-go cup"
+      ],
+      "description": "A disposable paper cup with a plastic lining for takeaway hot drinks, here the standard 12 oz size.",
+      "material": "paper",
+      "capacity_ml": 355,
+      "dimensions": {
+        "rim_diameter_mm": 90,
+        "base_diameter_mm": 60,
+        "height_mm": 112
+      },
+      "profile": "straight",
+      "handle": false,
+      "saucer": false,
+      "foot": "none",
+      "xref": {
+        "wikidata": "Q1131992"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-au-lait-bowl",
+      "name": "Café au lait bowl",
+      "aliases": [
+        "Bol",
+        "Bol à café"
+      ],
+      "description": "Wide handleless porcelain bowl on a low foot ring, used at the French breakfast table for dunking bread.",
+      "material": "porcelain",
+      "capacity_ml": 385,
+      "dimensions": {
+        "rim_diameter_mm": 140,
+        "base_diameter_mm": 70,
+        "height_mm": 76
+      },
+      "profile": "rounded",
+      "handle": false,
+      "saucer": false,
+      "foot": "foot",
+      "origin_country_code": "FR",
+      "checked_at": "2026-12-23T09:00:00Z"
+    }
+  ]
+}

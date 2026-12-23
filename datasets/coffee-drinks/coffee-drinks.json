@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schema.roastbook.coffee/coffee-drinks/coffee-drinks.schema.v0.5.2.json",
+  "$schema": "https://schema.roastbook.coffee/coffee-drinks/coffee-drinks.schema.v0.6.0.json",
   "meta": {
     "licence": "CDLA-Permissive-2.0"
   },
@@ -9,21 +9,25 @@
       "name": "Espresso",
       "aliases": [
         "Caffè",
-        "Doppio"
+        "Café solo",
+        "Petit noir"
       ],
-      "description": "A short, concentrated shot brewed under pressure, topped with a thin layer of crema. Every other espresso drink here starts from it. A double shot from about 18 g of coffee gives roughly 36 g in the cup.",
+      "description": "A single short shot of coffee brewed under pressure, about 25 ml with a layer of crema on top. In Italy simply 'un caffè'; order a doppio for two shots.",
       "temperature": "hot",
-      "vessel": "demitasse",
+      "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 36
+          "ml": 25
         }
       ],
       "brew_methods": [
         "espresso"
       ],
       "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q180289"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -31,7 +35,7 @@
       "name": "Ristretto",
       "description": "An espresso stopped early, with about half the water, so the shot is shorter, thicker and usually sweeter and less bitter than a full espresso.",
       "temperature": "hot",
-      "vessel": "demitasse",
+      "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
@@ -42,24 +46,33 @@
         "ristretto"
       ],
       "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q59047"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
       "id": "lungo",
       "name": "Lungo",
+      "aliases": [
+        "Café allongé"
+      ],
       "description": "An espresso run longer, with about twice the water pushed through the same coffee. It is larger and lighter in body than an espresso and often more bitter, because more is extracted from the grounds.",
       "temperature": "hot",
-      "vessel": "demitasse",
+      "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 70
+          "ml": 55
         }
       ],
       "brew_methods": [
         "lungo"
       ],
       "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q59048"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -71,11 +84,11 @@
       ],
       "description": "An espresso marked with a spoonful of milk foam on top. Only a little milk is added, so it still tastes mostly of the shot.",
       "temperature": "hot",
-      "vessel": "demitasse",
+      "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 36
+          "ml": 25
         },
         {
           "ingredient": "milk_foam",
@@ -86,21 +99,21 @@
         "espresso"
       ],
       "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q731543"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
       "id": "espresso-con-panna",
       "name": "Espresso con panna",
-      "aliases": [
-        "Café Viennois"
-      ],
       "description": "An espresso topped with a spoonful of sweetened whipped cream, which you sip the coffee through.",
       "temperature": "hot",
-      "vessel": "demitasse",
+      "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 36
+          "ml": 25
         },
         {
           "ingredient": "whipped_cream",
@@ -110,31 +123,34 @@
       "brew_methods": [
         "espresso"
       ],
+      "xref": {
+        "wikidata": "Q70408"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
       "id": "cortado",
       "name": "Cortado",
-      "aliases": [
-        "Gibraltar"
-      ],
-      "description": "An espresso cut with a similar or slightly larger amount of steamed milk that has very little foam, served in a small glass of about 120 ml. Smoother than a macchiato, stronger than a flat white.",
+      "description": "Espresso 'cut' with about the same amount of warm milk, served in a small glass. Stronger than a flat white, softer than a macchiato.",
       "temperature": "hot",
-      "vessel": "glass",
+      "drinkware": "small-coffee-glass",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 36
+          "ml": 30
         },
         {
           "ingredient": "steamed_milk",
-          "ml": 80
+          "ml": 30
         }
       ],
       "brew_methods": [
         "espresso"
       ],
       "origin_country_code": "ES",
+      "xref": {
+        "wikidata": "Q59072"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -143,17 +159,18 @@
       "aliases": [
         "Piccolo latte"
       ],
-      "description": "A ristretto topped with silky steamed milk in a small glass, like a tiny latte. The short shot keeps the coffee noticeable through the milk.",
+      "description": "A ristretto topped up with steamed milk in a small glass, like a tiny latte. A Sydney café staple.",
       "temperature": "hot",
-      "vessel": "glass",
+      "drinkware": "small-coffee-glass",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 20
+          "ml": 20,
+          "name": "Ristretto"
         },
         {
           "ingredient": "steamed_milk",
-          "ml": 60
+          "ml": 50
         },
         {
           "ingredient": "milk_foam",
@@ -163,14 +180,15 @@
       "brew_methods": [
         "ristretto"
       ],
+      "origin_country_code": "AU",
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
       "id": "flat-white",
       "name": "Flat white",
-      "description": "A double espresso with steamed milk textured to a thin, glossy layer of microfoam, served in a cup of about 160 ml. Less milk and foam than a latte, so the coffee tastes stronger.",
+      "description": "A double espresso with steamed milk and only a thin layer of velvety microfoam, in a cup of about 170 ml. Australia and New Zealand both claim it.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
@@ -178,7 +196,7 @@
         },
         {
           "ingredient": "steamed_milk",
-          "ml": 110
+          "ml": 120
         },
         {
           "ingredient": "milk_foam",
@@ -188,6 +206,9 @@
       "brew_methods": [
         "espresso"
       ],
+      "xref": {
+        "wikidata": "Q62449"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -195,11 +216,11 @@
       "name": "Cappuccino",
       "description": "Espresso with steamed milk and a thick cap of milk foam, roughly a third of each by volume. The foam makes it feel lighter and airier than a latte of the same size.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 36
+          "ml": 25
         },
         {
           "ingredient": "steamed_milk",
@@ -207,13 +228,16 @@
         },
         {
           "ingredient": "milk_foam",
-          "ml": 60
+          "ml": 65
         }
       ],
       "brew_methods": [
         "espresso"
       ],
       "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q159774"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -224,7 +248,7 @@
       ],
       "description": "Espresso with plenty of steamed milk and a thin layer of foam on top. The mildest of the classic milk drinks, often served in a glass or a large cup.",
       "temperature": "hot",
-      "vessel": "glass",
+      "drinkware": "latte-cup",
       "layers": [
         {
           "ingredient": "espresso",
@@ -243,6 +267,9 @@
         "espresso"
       ],
       "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q841774"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -250,7 +277,7 @@
       "name": "Latte macchiato",
       "description": "Steamed milk in a tall glass, marked by an espresso poured in on top. Because the hot coffee is lighter than the milk and heavier than the foam, it settles between them and the drink shows three layers.",
       "temperature": "hot",
-      "vessel": "tall_glass",
+      "drinkware": "latte-macchiato-glass",
       "layers": [
         {
           "ingredient": "steamed_milk",
@@ -269,6 +296,9 @@
         "espresso"
       ],
       "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q22929"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -280,7 +310,7 @@
       ],
       "description": "A latte with chocolate: chocolate sauce in the bottom of the cup, espresso stirred into it, then steamed milk. Often finished with whipped cream instead of foam.",
       "temperature": "hot",
-      "vessel": "glass",
+      "drinkware": "latte-cup",
       "layers": [
         {
           "ingredient": "chocolate",
@@ -312,7 +342,7 @@
       ],
       "description": "An espresso lengthened with hot water poured on top, giving a cup about the strength of filter coffee but with an espresso's flavour.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "coffee-cup",
       "layers": [
         {
           "ingredient": "espresso",
@@ -326,6 +356,9 @@
       "brew_methods": [
         "espresso"
       ],
+      "xref": {
+        "wikidata": "Q1152551"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -333,7 +366,7 @@
       "name": "Long black",
       "description": "Hot water first, then a double espresso poured on top. It is smaller than an americano and the crema stays on the surface because the shot is not hit by the water.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "water",
@@ -347,22 +380,27 @@
       "brew_methods": [
         "espresso"
       ],
+      "xref": {
+        "wikidata": "Q849290"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
       "id": "kleiner-brauner",
       "name": "Kleiner Brauner",
-      "description": "A single Mokka, as Vienna calls espresso, with a splash of milk or cream. Cafés often bring the milk in a small jug on the side so you can add as much as you like.",
+      "description": "A single Mokka, as Vienna calls espresso, with a splash of cream (Obers) or milk. Cafés often bring the cream in a small jug so you can add as much as you like.",
       "temperature": "hot",
-      "vessel": "demitasse",
+      "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30
+          "ml": 30,
+          "name": "Mokka"
         },
         {
-          "ingredient": "hot_milk",
-          "ml": 15
+          "ingredient": "cream",
+          "ml": 15,
+          "name": "Obers"
         }
       ],
       "brew_methods": [
@@ -377,17 +415,19 @@
       "aliases": [
         "Grosser Brauner"
       ],
-      "description": "A double Mokka with a splash of milk or cream, served in a larger cup. The coffee stays strong and dark; the milk only softens the edges.",
+      "description": "A double Mokka with a splash of cream (Obers) or milk, served in a larger cup. The coffee stays strong and dark; the cream only softens the edges.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 60
+          "ml": 60,
+          "name": "Double Mokka"
         },
         {
-          "ingredient": "hot_milk",
-          "ml": 30
+          "ingredient": "cream",
+          "ml": 30,
+          "name": "Obers"
         }
       ],
       "brew_methods": [
@@ -402,17 +442,18 @@
       "aliases": [
         "Verlaengerter"
       ],
-      "description": "A single Mokka lengthened with about twice as much hot water, so it is milder and longer but still close to espresso. Vienna's answer to the americano, usually served with milk on the side.",
+      "description": "A single Mokka lengthened with hot water, so it is milder and longer but still close to espresso. Vienna's answer to the americano, usually served with milk on the side.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30
+          "ml": 30,
+          "name": "Mokka"
         },
         {
           "ingredient": "water",
-          "ml": 70
+          "ml": 50
         }
       ],
       "brew_methods": [
@@ -429,11 +470,12 @@
       ],
       "description": "Vienna's everyday milk coffee: a single Mokka with steamed milk and a cap of foam in a large cup. Close to a cappuccino but usually milder and milkier.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30
+          "ml": 30,
+          "name": "Mokka"
         },
         {
           "ingredient": "steamed_milk",
@@ -448,6 +490,9 @@
         "espresso"
       ],
       "origin_country_code": "AT",
+      "xref": {
+        "wikidata": "Q70461"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -455,11 +500,12 @@
       "name": "Franziskaner",
       "description": "A Wiener Melange topped with whipped cream instead of milk foam. The cream melts slowly into the milky coffee as you drink.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30
+          "ml": 30,
+          "name": "Mokka"
         },
         {
           "ingredient": "steamed_milk",
@@ -474,18 +520,22 @@
         "espresso"
       ],
       "origin_country_code": "AT",
+      "xref": {
+        "wikidata": "Q47472966"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
       "id": "kaffee-verkehrt",
       "name": "Kaffee verkehrt",
-      "description": "Literally 'coffee the wrong way round': more milk than coffee, often served in a glass. Milder than a Melange, closer to a latte.",
+      "description": "Literally 'coffee the wrong way round': about twice as much milk as coffee. Milder than a Melange, closer to a latte.",
       "temperature": "hot",
-      "vessel": "glass",
+      "drinkware": "latte-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30
+          "ml": 60,
+          "name": "Mokka"
         },
         {
           "ingredient": "steamed_milk",
@@ -493,7 +543,7 @@
         },
         {
           "ingredient": "milk_foam",
-          "ml": 30
+          "ml": 20
         }
       ],
       "brew_methods": [
@@ -510,11 +560,12 @@
       ],
       "description": "A double Mokka in a glass under a thick layer of whipped cream. You sip the hot, strong coffee through the cold, sweet cream.",
       "temperature": "hot",
-      "vessel": "glass",
+      "drinkware": "einspaenner-glass",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 60
+          "ml": 60,
+          "name": "Double Mokka"
         },
         {
           "ingredient": "whipped_cream",
@@ -525,6 +576,9 @@
         "espresso"
       ],
       "origin_country_code": "AT",
+      "xref": {
+        "wikidata": "Q1309217"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -537,7 +591,7 @@
       ],
       "description": "Coffee brewed by letting hot water flow through or steep in ground coffee, by hand or in a machine, and served black. Lighter in body than espresso, with room for clear, delicate flavours.",
       "temperature": "hot",
-      "vessel": "mug",
+      "drinkware": "mug",
       "layers": [
         {
           "ingredient": "coffee",
@@ -558,7 +612,7 @@
       ],
       "description": "Strong brewed coffee and hot milk in about equal parts, traditionally in a wide bowl at breakfast. Unlike a latte it starts from brewed coffee rather than espresso.",
       "temperature": "hot",
-      "vessel": "bowl",
+      "drinkware": "cafe-au-lait-bowl",
       "layers": [
         {
           "ingredient": "coffee",
@@ -570,6 +624,9 @@
         }
       ],
       "origin_country_code": "FR",
+      "xref": {
+        "wikidata": "Q259109"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -577,7 +634,7 @@
       "name": "Café con leche",
       "description": "Espresso topped up with about as much hot milk again, the standard breakfast coffee in Spain. Stronger and less foamy than a latte.",
       "temperature": "hot",
-      "vessel": "cup",
+      "drinkware": "latte-cup",
       "layers": [
         {
           "ingredient": "espresso",
@@ -592,6 +649,9 @@
         "espresso"
       ],
       "origin_country_code": "ES",
+      "xref": {
+        "wikidata": "Q1061720"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -602,7 +662,7 @@
       ],
       "description": "Espresso poured over sweetened condensed milk in a small glass, so the two sit in separate layers until you stir them. Very sweet and rich.",
       "temperature": "hot",
-      "vessel": "glass",
+      "drinkware": "gibraltar-glass",
       "layers": [
         {
           "ingredient": "condensed_milk",
@@ -617,6 +677,9 @@
         "espresso"
       ],
       "origin_country_code": "ES",
+      "xref": {
+        "wikidata": "Q3821876"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -624,7 +687,7 @@
       "name": "Galão",
       "description": "Portugal's tall milk coffee: espresso with about three times as much foamed milk, served in a tall glass. Mild and milky, similar to a latte.",
       "temperature": "hot",
-      "vessel": "tall_glass",
+      "drinkware": "galao-glass",
       "layers": [
         {
           "ingredient": "espresso",
@@ -643,14 +706,21 @@
         "espresso"
       ],
       "origin_country_code": "PT",
+      "xref": {
+        "wikidata": "Q59040"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
       "id": "turkish-coffee",
       "name": "Turkish coffee",
+      "aliases": [
+        "Türk kahvesi",
+        "Greek coffee"
+      ],
       "description": "Very finely ground coffee simmered with water, and often sugar, in a small pot called a cezve. It is poured unfiltered, so the grounds settle at the bottom of the cup. Thick, strong and topped with a light foam.",
       "temperature": "hot",
-      "vessel": "demitasse",
+      "drinkware": "fincan",
       "layers": [
         {
           "ingredient": "coffee",
@@ -661,6 +731,9 @@
         "cezve"
       ],
       "origin_country_code": "TR",
+      "xref": {
+        "wikidata": "Q43022"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -671,7 +744,7 @@
       ],
       "description": "A scoop of vanilla ice cream drowned in a freshly pulled espresso, eaten with a spoon as it melts. Halfway between a dessert and a coffee.",
       "temperature": "hot",
-      "vessel": "glass",
+      "drinkware": "small-glass",
       "layers": [
         {
           "ingredient": "ice_cream",
@@ -686,6 +759,9 @@
         "espresso"
       ],
       "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q59059"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -693,7 +769,7 @@
       "name": "Iced latte",
       "description": "Espresso poured over ice and cold milk. Without steaming there is no foam, and the cold keeps the milk tasting sweet and fresh.",
       "temperature": "iced",
-      "vessel": "tall_glass",
+      "drinkware": "tall-glass",
       "layers": [
         {
           "ingredient": "ice",
@@ -718,7 +794,7 @@
       "name": "Iced americano",
       "description": "An espresso poured over ice and cold water. A quick iced black coffee that keeps the espresso's flavour.",
       "temperature": "iced",
-      "vessel": "tall_glass",
+      "drinkware": "tall-glass",
       "layers": [
         {
           "ingredient": "ice",
@@ -743,7 +819,7 @@
       "name": "Espresso tonic",
       "description": "An espresso poured slowly onto tonic water and ice, so it floats on top before mixing. Bitter, bright and fizzy; fruity espresso works especially well.",
       "temperature": "iced",
-      "vessel": "tall_glass",
+      "drinkware": "tall-glass",
       "layers": [
         {
           "ingredient": "ice",
@@ -761,6 +837,9 @@
       "brew_methods": [
         "espresso"
       ],
+      "xref": {
+        "wikidata": "Q28683512"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
@@ -768,7 +847,7 @@
       "name": "Cold brew",
       "description": "Coarse coffee steeped in cold water for many hours, filtered and served over ice. It tastes smooth and less sharp than hot-brewed coffee, often with chocolatey notes.",
       "temperature": "iced",
-      "vessel": "glass",
+      "drinkware": "tumbler",
       "layers": [
         {
           "ingredient": "ice",
@@ -782,17 +861,21 @@
       "brew_methods": [
         "cold-brew"
       ],
+      "xref": {
+        "wikidata": "Q5142444"
+      },
       "checked_at": "2026-12-23T09:00:00Z"
     },
     {
       "id": "vietnamese-iced-coffee",
       "name": "Vietnamese iced coffee",
       "aliases": [
-        "Cà phê sữa đá"
+        "Cà phê sữa đá",
+        "Cà phê nâu đá"
       ],
       "description": "Dark, strong coffee dripped through a phin filter onto sweetened condensed milk, stirred and poured over ice. Sweet, rich and very strong.",
       "temperature": "iced",
-      "vessel": "glass",
+      "drinkware": "tumbler",
       "layers": [
         {
           "ingredient": "condensed_milk",
@@ -800,17 +883,2638 @@
         },
         {
           "ingredient": "coffee",
-          "ml": 60
+          "ml": 60,
+          "name": "Phin coffee"
         },
         {
           "ingredient": "ice",
-          "ml": 100
+          "ml": 150
         }
       ],
       "brew_methods": [
         "phin"
       ],
       "origin_country_code": "VN",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "doppio",
+      "name": "Caffè doppio",
+      "aliases": [
+        "Doppio",
+        "Espresso doppio",
+        "Café duplo"
+      ],
+      "description": "A double espresso: twice the ground coffee in a larger filter basket, giving about twice the volume of a single shot, served in a slightly larger espresso cup.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 50
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q5297347"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "caffe-corretto",
+      "name": "Caffè corretto",
+      "aliases": [
+        "Corretto",
+        "Caffè corretto alla grappa"
+      ],
+      "description": "An espresso 'corrected' with a small measure of spirit, most often grappa, otherwise brandy or sambuca. The spirit is poured in or served alongside so you can add it yourself.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 25
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Grappa",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q62451"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "marocchino",
+      "name": "Marocchino",
+      "aliases": [
+        "Caffè marocchino"
+      ],
+      "description": "A small glass of espresso topped with frothed milk, dusted with cocoa inside the glass and on top. Some bars add a little hot chocolate under the coffee. Common in northern Italian bars.",
+      "temperature": "hot",
+      "drinkware": "small-coffee-glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 25
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 45
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q3849770"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "bicerin",
+      "name": "Bicerin",
+      "aliases": [
+        "Bicerin 'd Cavour"
+      ],
+      "description": "Turin's layered speciality, regional to Piedmont: thick hot chocolate, then espresso, then cold lightly whipped cream, served unstirred in a small handleless glass so you taste each layer in turn.",
+      "temperature": "hot",
+      "drinkware": "bicerin-glass",
+      "layers": [
+        {
+          "ingredient": "chocolate",
+          "name": "Drinking chocolate",
+          "ml": 40
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "cream",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q83539"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "caffe-shakerato",
+      "name": "Caffè shakerato",
+      "aliases": [
+        "Shakerato"
+      ],
+      "description": "Espresso shaken hard with ice and liquid sugar, then strained into a chilled stemmed glass. The shaking chills it and builds a thick, pale foam on top. An Italian summer bar staple.",
+      "temperature": "cold",
+      "drinkware": "cocktail-glass",
+      "layers": [
+        {
+          "ingredient": "syrup",
+          "name": "Cane sugar syrup",
+          "ml": 10
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 50
+        },
+        {
+          "ingredient": "coffee_foam",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q1025528"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "caffe-freddo",
+      "name": "Caffè freddo",
+      "description": "Espresso sweetened and chilled in advance, poured cold from the bar's fridge, sometimes over ice. A common summer order in Italian bars, simpler than a shakerato.",
+      "temperature": "cold",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Chilled espresso",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "caffe-leccese",
+      "name": "Caffè leccese",
+      "aliases": [
+        "Caffè in ghiaccio con latte di mandorla"
+      ],
+      "description": "A regional iced coffee from Lecce and Salento: hot espresso poured over ice in a glass that already holds almond syrup, then stirred. Sweet, nutty and very cold.",
+      "temperature": "iced",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "syrup",
+          "name": "Almond syrup",
+          "ml": 20
+        },
+        {
+          "ingredient": "ice",
+          "ml": 60
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "espressino",
+      "name": "Espressino",
+      "aliases": [
+        "Espressino barese"
+      ],
+      "description": "A regional drink from central Apulia, around Bari: a short espresso in a small glass topped with dense hot milk cream and dusted with cocoa. Creamier than a macchiato, stronger than a cappuccino.",
+      "temperature": "hot",
+      "drinkware": "small-coffee-glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Ristretto",
+          "ml": 20
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 40
+        }
+      ],
+      "brew_methods": [
+        "ristretto"
+      ],
+      "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q3733231"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "caffe-della-moka",
+      "name": "Caffè della moka",
+      "aliases": [
+        "Caffè moka",
+        "Moka coffee",
+        "Moka pot coffee"
+      ],
+      "description": "The everyday home coffee of Italy: brewed on the stove in an aluminium moka pot, which pushes steam-pressured water up through the grounds. Stronger than filter coffee, lighter than espresso.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Moka pot coffee",
+          "ml": 50
+        }
+      ],
+      "brew_methods": [
+        "moka-pot"
+      ],
+      "origin_country_code": "IT",
+      "xref": {
+        "wikidata": "Q91466557"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kleiner-schwarzer",
+      "name": "Kleiner Schwarzer",
+      "aliases": [
+        "Kleiner Mokka",
+        "Mokka"
+      ],
+      "description": "Vienna's name for a single espresso, served black in a small cup on a tray with a glass of water. The base from which the Brauner, Verlängerter and Melange are built.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Mokka",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "grosser-schwarzer",
+      "name": "Großer Schwarzer",
+      "aliases": [
+        "Grosser Schwarzer",
+        "Großer Mokka",
+        "Doppelmokka"
+      ],
+      "description": "A double Mokka served black in a larger cup, the standard strong black coffee of a Viennese coffee house.",
+      "temperature": "hot",
+      "drinkware": "cappuccino-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Double Mokka",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kapuziner",
+      "name": "Kapuziner",
+      "description": "A small black Mokka darkened with just a few drops of cream, named after the brown habit of the Capuchin friars. Some cafés top it with whipped cream and cocoa instead.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Mokka",
+          "ml": 30
+        },
+        {
+          "ingredient": "cream",
+          "name": "Obers",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "xref": {
+        "wikidata": "Q1300796"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "fiaker",
+      "name": "Fiaker",
+      "aliases": [
+        "Fiakerkaffee"
+      ],
+      "description": "A strong Mokka in a glass with sugar and a shot of rum, slivovitz or kirsch, often under whipped cream. Named after Vienna's cab drivers, who drank it to stay warm.",
+      "temperature": "hot",
+      "drinkware": "einspaenner-glass",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 5
+        },
+        {
+          "ingredient": "espresso",
+          "name": "Mokka",
+          "ml": 60
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Rum",
+          "ml": 20
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 40
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "maria-theresia",
+      "name": "Maria Theresia",
+      "description": "A Viennese coffee with orange liqueur: a double Mokka with a measure of orange liqueur, usually finished with whipped cream and sometimes coloured sugar sprinkles.",
+      "temperature": "hot",
+      "drinkware": "cappuccino-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Double Mokka",
+          "ml": 60
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Orange liqueur",
+          "ml": 20
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 40
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "eiskaffee",
+      "name": "Eiskaffee",
+      "aliases": [
+        "Wiener Eiskaffee",
+        "Eiscafé"
+      ],
+      "description": "The German and Austrian iced coffee: chilled brewed coffee poured over vanilla ice cream, topped with whipped cream and served in a tall glass with a straw and long spoon. A café and ice-cream-parlour classic.",
+      "temperature": "cold",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "ice_cream",
+          "name": "Vanilla ice cream",
+          "ml": 100
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Chilled coffee",
+          "ml": 150
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 50
+        }
+      ],
+      "brew_methods": [
+        "batch-brew"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "pharisaeer",
+      "name": "Pharisäer",
+      "aliases": [
+        "Pharisaeer"
+      ],
+      "description": "North Frisia's hot coffee with rum: sweetened strong coffee with about 4 cl of dark rum hidden under a cap of whipped cream, drunk through the cream without stirring. From the island of Nordstrand.",
+      "temperature": "hot",
+      "drinkware": "pharisaeer-cup",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 5
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 115
+        },
+        {
+          "ingredient": "spirit",
+          "ml": 40,
+          "name": "Rum"
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 40
+        }
+      ],
+      "brew_methods": [
+        "batch-brew"
+      ],
+      "origin_country_code": "DE",
+      "xref": {
+        "wikidata": "Q20674"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ruedesheimer-kaffee",
+      "name": "Rüdesheimer Kaffee",
+      "aliases": [
+        "Ruedesheimer Kaffee",
+        "Rüdesheimer"
+      ],
+      "description": "Asbach brandy and sugar cubes are flambéed in a special cup, topped with strong coffee and crowned with vanilla-sweetened whipped cream and chocolate shavings. Created in Rüdesheim am Rhein in 1957.",
+      "temperature": "hot",
+      "drinkware": "ruedesheimer-cup",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 6
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Asbach brandy",
+          "ml": 40
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 125
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 50
+        }
+      ],
+      "brew_methods": [
+        "batch-brew"
+      ],
+      "origin_country_code": "DE",
+      "xref": {
+        "wikidata": "Q56784"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kaennchen-kaffee",
+      "name": "Kännchen Kaffee",
+      "aliases": [
+        "Ein Kännchen",
+        "Kännchen"
+      ],
+      "description": "Filter coffee served in a small lidded pot holding about two cups, with a cup and saucer, milk and sugar. German cafés traditionally sold coffee on the terrace only by the pot: 'draußen nur Kännchen'.",
+      "temperature": "hot",
+      "drinkware": "kaennchen",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Filter coffee",
+          "ml": 300
+        }
+      ],
+      "brew_methods": [
+        "batch-brew"
+      ],
+      "origin_country_code": "DE",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kafi-creme",
+      "name": "Kafi Crème",
+      "aliases": [
+        "Kafi Crème",
+        "Schümli",
+        "Schümlikafi",
+        "Caffè crema",
+        "Café Crème (Swiss)"
+      ],
+      "description": "Switzerland's standard restaurant coffee: a long coffee from an espresso machine, ground coarser and run to about 120-140 ml, served with a small portion of coffee cream. In Germany the same long cup is often served black.",
+      "temperature": "hot",
+      "drinkware": "coffee-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Long espresso",
+          "ml": 130
+        },
+        {
+          "ingredient": "cream",
+          "name": "Coffee cream",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "lungo"
+      ],
+      "xref": {
+        "wikidata": "Q1139549"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "schale",
+      "name": "Schale",
+      "aliases": [
+        "Milchkaffee (Switzerland)",
+        "Schale hell"
+      ],
+      "description": "The Swiss-German order for a milk coffee: coffee with a large share of hot milk in a big cup or bowl, named after the vessel. 'Schale hell' asks for extra milk.",
+      "temperature": "hot",
+      "drinkware": "latte-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Café crème",
+          "ml": 100
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 120
+        }
+      ],
+      "brew_methods": [
+        "lungo"
+      ],
+      "origin_country_code": "CH",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kafi-fertig",
+      "name": "Kafi fertig",
+      "aliases": [
+        "Kafi Luz",
+        "Kaffee fertig",
+        "Luzerner Kafi",
+        "Kafi Träsch"
+      ],
+      "description": "Central Switzerland's coffee with schnapps: very weak sweetened coffee, often from instant, with fruit brandy such as Träsch, plum or kirsch, served in a glass. Kafi Luz is so pale you can read a newspaper through it.",
+      "temperature": "hot",
+      "drinkware": "kafi-glass",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 8
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Weak coffee",
+          "ml": 150
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Träsch",
+          "ml": 30
+        }
+      ],
+      "origin_country_code": "CH",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "schuemli-pfluemli",
+      "name": "Schümli Pflümli",
+      "aliases": [
+        "Schuemli Pfluemli"
+      ],
+      "description": "A Swiss après-ski coffee: sugar and plum brandy (Pflümli) in a warmed coffee glass, topped up with strong coffee and finished with a little whipped cream and cocoa.",
+      "temperature": "hot",
+      "drinkware": "kafi-glass",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 8
+        },
+        {
+          "ingredient": "spirit",
+          "ml": 35,
+          "name": "Pflümli"
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 125
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 30
+        }
+      ],
+      "origin_country_code": "CH",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-creme",
+      "name": "Café crème",
+      "aliases": [
+        "Un crème",
+        "Grand crème",
+        "Petit crème"
+      ],
+      "description": "The French café's breakfast milk coffee: an espresso topped with hot frothed milk in a large cup. A 'grand crème' uses a double shot and a bigger cup.",
+      "temperature": "hot",
+      "drinkware": "cappuccino-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 110
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 20
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "FR",
+      "xref": {
+        "wikidata": "Q142368706"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-noisette",
+      "name": "Café noisette",
+      "aliases": [
+        "Noisette",
+        "Un noisette"
+      ],
+      "description": "An espresso with just a dash of hot milk or foam, named for the hazelnut colour it turns, not for any nut flavour. The French counterpart of the macchiato.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "FR",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-liegeois",
+      "name": "Café liégeois",
+      "aliases": [
+        "Café liegeois"
+      ],
+      "description": "A French dessert drink: cold sweetened coffee poured over coffee or vanilla ice cream in a tall glass and topped with Chantilly cream. Named after Liège during the First World War.",
+      "temperature": "cold",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "ice_cream",
+          "name": "Coffee ice cream",
+          "ml": 100
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Cold coffee",
+          "ml": 100
+        },
+        {
+          "ingredient": "whipped_cream",
+          "name": "Chantilly cream",
+          "ml": 50
+        }
+      ],
+      "origin_country_code": "FR",
+      "xref": {
+        "wikidata": "Q2080641"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "mazagran",
+      "name": "Mazagran",
+      "aliases": [
+        "Café mazagran",
+        "Mazagrã"
+      ],
+      "description": "A sweetened iced coffee named after a fort in French Algeria. In Portugal it is espresso poured over ice with sugar and a slice of lemon, sometimes with rum; Austrian cafés add rum or maraschino.",
+      "temperature": "iced",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 80
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "DZ",
+      "xref": {
+        "wikidata": "Q9285712"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "carajillo",
+      "name": "Carajillo",
+      "aliases": [
+        "Cigaló",
+        "Carajillo quemado"
+      ],
+      "description": "Espresso combined with a spirit such as brandy, rum, orujo or anís in a small glass. In the 'quemado' style the spirit is first flamed with sugar, lemon peel and coffee beans.",
+      "temperature": "hot",
+      "drinkware": "gibraltar-glass",
+      "layers": [
+        {
+          "ingredient": "spirit",
+          "name": "Brandy or rum",
+          "ml": 20
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "xref": {
+        "wikidata": "Q25620"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-con-hielo",
+      "name": "Café con hielo",
+      "aliases": [
+        "Café del tiempo",
+        "Café del temps"
+      ],
+      "description": "Spain's summer coffee: a sweetened espresso arrives with a separate glass of ice, and you pour the coffee over the ice yourself. In Valencia, as café del tiempo, the glass also holds a slice of lemon.",
+      "temperature": "iced",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 60
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "ES",
+      "xref": {
+        "wikidata": "Q5739227"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "leche-y-leche",
+      "name": "Leche y leche",
+      "aliases": [
+        "Leche leche",
+        "Café leche y leche"
+      ],
+      "description": "A layered Canary Islands coffee: condensed milk in the bottom of a small glass, espresso over it, then hot frothed milk on top, giving three bands of colour until stirred. Barraquito without the liqueur.",
+      "temperature": "hot",
+      "drinkware": "gibraltar-glass",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 20
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 40
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "ES",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "barraquito",
+      "name": "Barraquito",
+      "aliases": [
+        "Zaperoco",
+        "Café barraquito"
+      ],
+      "description": "A Canary Islands speciality from Tenerife, layered in a glass: condensed milk, Licor 43, espresso and frothed milk, finished with cinnamon and a twist of lemon peel. Sweet, aromatic and strong.",
+      "temperature": "hot",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 20
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Licor 43",
+          "ml": 20
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 40
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 20
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 20
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "ES",
+      "xref": {
+        "wikidata": "Q5720026"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "bica",
+      "name": "Bica",
+      "aliases": [
+        "Um café",
+        "Cimbalino"
+      ],
+      "description": "Lisbon's word for an espresso, called cimbalino in Porto and simply 'um café' elsewhere. Pulled a little longer than the Italian shot from a lighter roast, so it tastes slightly smoother.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 35
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "PT",
+      "xref": {
+        "wikidata": "Q856712"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "pingado",
+      "name": "Pingado",
+      "aliases": [
+        "Pingo",
+        "Café pingado"
+      ],
+      "description": "A Portuguese espresso with just a few drops of milk, served in the usual small cup. Close to a macchiato but with even less milk.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 35
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "PT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "garoto",
+      "name": "Garoto",
+      "aliases": [
+        "Café garoto"
+      ],
+      "description": "A small Portuguese milk coffee: espresso with roughly as much frothed milk, served in an espresso cup. Order it 'clarinho' for more milk or 'escurinho' for more coffee.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 25
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "PT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "meia-de-leite",
+      "name": "Meia de leite",
+      "aliases": [
+        "Meia-de-leite"
+      ],
+      "description": "Portugal's everyday milk coffee in a large cup: coffee and hot milk in roughly equal parts, hence 'half milk'. Can be made with espresso or filter coffee, and ordered darker or lighter.",
+      "temperature": "hot",
+      "drinkware": "cappuccino-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Long espresso",
+          "ml": 80
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 80
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "PT",
+      "xref": {
+        "wikidata": "Q119039929"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "abatanado",
+      "name": "Abatanado",
+      "aliases": [
+        "Café abatanado"
+      ],
+      "description": "A long Portuguese black coffee: espresso stretched with hot water in a large cup, like an americano but stronger. Some cafés make it from two shots.",
+      "temperature": "hot",
+      "drinkware": "cappuccino-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "water",
+          "ml": 110
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "PT",
+      "xref": {
+        "wikidata": "Q119039931"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-com-cheirinho",
+      "name": "Café com cheirinho",
+      "aliases": [
+        "Bica com cheirinho",
+        "Café com música"
+      ],
+      "description": "A Portuguese espresso 'with a little scent': a splash of aguardente, bagaço or medronho added to the cup or served alongside, usually after a meal or in cold weather.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 35
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Aguardente",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "PT",
+      "xref": {
+        "wikidata": "Q5017269"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "carioca",
+      "name": "Carioca",
+      "aliases": [
+        "Carioca de café"
+      ],
+      "description": "A deliberately weak Portuguese coffee: after an espresso is pulled, more water is run through the same grounds, giving a full cup that is closer to filter coffee in strength.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Weak espresso",
+          "ml": 45
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "PT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "frappe",
+      "name": "Frappé",
+      "aliases": [
+        "Café frappé",
+        "Greek frappé",
+        "Φραπέ"
+      ],
+      "description": "Greece's foamy iced coffee: instant coffee shaken with sugar and a little water into a thick foam, then topped up with cold water and ice in a tall glass, with milk if asked. Drunk slowly through a straw.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "water",
+          "ml": 120
+        },
+        {
+          "ingredient": "ice",
+          "ml": 80
+        },
+        {
+          "ingredient": "coffee_foam",
+          "name": "Instant coffee foam",
+          "ml": 80
+        }
+      ],
+      "origin_country_code": "GR",
+      "xref": {
+        "wikidata": "Q750291"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "freddo-espresso",
+      "name": "Freddo espresso",
+      "aliases": [
+        "Φρέντο εσπρέσο"
+      ],
+      "description": "Greece's iced espresso: a double espresso blended with ice, and sugar if wanted, in a frother until lightly foamy, then poured over fresh ice. The most ordered summer coffee in Greece alongside the freddo cappuccino.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "GR",
+      "xref": {
+        "wikidata": "Q42162984"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "freddo-cappuccino",
+      "name": "Freddo cappuccino",
+      "aliases": [
+        "Φρέντο καπουτσίνο"
+      ],
+      "description": "A freddo espresso topped with afrógala, a thick cold milk foam whipped in a frother. Tastes and is made quite differently from a hot Italian cappuccino; rarely seen outside Greece and Cyprus.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 60
+        },
+        {
+          "ingredient": "cold_foam",
+          "name": "Afrógala",
+          "ml": 80
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "GR",
+      "xref": {
+        "wikidata": "Q135725164"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "koffie-verkeerd",
+      "name": "Koffie verkeerd",
+      "aliases": [
+        "Lait russe"
+      ],
+      "description": "Dutch 'wrong coffee': a cup with at most half coffee and at least half warm milk, the reverse of the usual splash of milk. Today often made from espresso and frothed milk, close to a latte.",
+      "temperature": "hot",
+      "drinkware": "latte-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 80
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 160
+        }
+      ],
+      "brew_methods": [
+        "batch-brew",
+        "espresso"
+      ],
+      "origin_country_code": "NL",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "hasseltse-koffie",
+      "name": "Hasseltse koffie",
+      "aliases": [
+        "Vlaamse koffie",
+        "Afzakkertje"
+      ],
+      "description": "A Flemish coffee from Hasselt: strong coffee with Hasselt jenever and sugar under a layer of whipped cream, sometimes with crème de cacao. Belgium's answer to Irish coffee.",
+      "temperature": "hot",
+      "drinkware": "irish-coffee-glass",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 5
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 150
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Jenever",
+          "ml": 30
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 40
+        }
+      ],
+      "origin_country_code": "BE",
+      "xref": {
+        "wikidata": "Q84284426"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kokkaffe",
+      "name": "Kokkaffe",
+      "aliases": [
+        "Kokekaffe",
+        "Boiled coffee",
+        "Keitetty kahvi"
+      ],
+      "description": "Nordic boiled coffee: coarse grounds brought to the boil with water in a pot or kettle, left to settle, then poured off the grounds. Once the everyday method in Sweden, Norway and Finland, still common outdoors.",
+      "temperature": "hot",
+      "drinkware": "coffee-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Boiled coffee",
+          "ml": 150
+        }
+      ],
+      "xref": {
+        "wikidata": "Q116603699"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "karsk",
+      "name": "Karsk",
+      "aliases": [
+        "Kaffekask",
+        "Kaffegök",
+        "Kask",
+        "Kaffedoktor"
+      ],
+      "description": "A Norwegian coffee and spirit drink from Trøndelag: weak hot coffee mixed with home-distilled spirit or vodka, sometimes sweetened. Sweden knows it as kaffekask or kaffegök.",
+      "temperature": "hot",
+      "drinkware": "coffee-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 60
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Moonshine",
+          "ml": 60
+        }
+      ],
+      "origin_country_code": "NO",
+      "xref": {
+        "wikidata": "Q70428"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "irish-coffee",
+      "name": "Irish coffee",
+      "aliases": [
+        "Caife Gaelach",
+        "Gaelic coffee"
+      ],
+      "description": "Hot coffee sweetened with sugar and laced with Irish whiskey, with lightly whipped cream floated on top so you drink the coffee through it. Created at Foynes airbase around 1943.",
+      "temperature": "hot",
+      "drinkware": "irish-coffee-glass",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "name": "Brown sugar",
+          "ml": 5
+        },
+        {
+          "ingredient": "spirit",
+          "name": "Irish whiskey",
+          "ml": 50
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 120
+        },
+        {
+          "ingredient": "cream",
+          "name": "Lightly whipped cream",
+          "ml": 40
+        }
+      ],
+      "brew_methods": [
+        "batch-brew"
+      ],
+      "origin_country_code": "IE",
+      "xref": {
+        "wikidata": "Q622954"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "bosnian-coffee",
+      "name": "Bosanska kahva",
+      "aliases": [
+        "Bosnian coffee"
+      ],
+      "description": "Bosnia's version of Turkish coffee: the water is heated first and the fine coffee stirred in off the heat, without sugar. It comes in its džezva on a tray with a handleless fildžan, sugar cubes, rahat lokum and water.",
+      "temperature": "hot",
+      "drinkware": "fildzan",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "cezve"
+      ],
+      "origin_country_code": "BA",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "turek",
+      "name": "Turek",
+      "aliases": [
+        "Turecká káva",
+        "Czech-style Turkish coffee",
+        "Kafe s lógrem"
+      ],
+      "description": "The Czech and Slovak 'Turkish': boiling water poured straight onto ground coffee in a glass or cup, left a few minutes for the grounds to sink, then drunk off the sediment. Still on many Czech menus.",
+      "temperature": "hot",
+      "drinkware": "mug",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 180
+        }
+      ],
+      "xref": {
+        "wikidata": "Q15726911"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "raf-coffee",
+      "name": "Raf",
+      "aliases": [
+        "Raf coffee",
+        "Раф-кофе",
+        "Раф"
+      ],
+      "description": "A Moscow invention of the late 1990s: a single espresso steamed together with light cream and vanilla sugar into a smooth, sweet, lightly foamed drink. Popular across the former USSR.",
+      "temperature": "hot",
+      "drinkware": "latte-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "sugar",
+          "name": "Vanilla sugar",
+          "ml": 5
+        },
+        {
+          "ingredient": "cream",
+          "ml": 110
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "RU",
+      "xref": {
+        "wikidata": "Q57243997"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "red-eye",
+      "name": "Red eye",
+      "aliases": [
+        "Shot in the dark",
+        "Black eye (double shot)",
+        "Dead eye (triple shot)"
+      ],
+      "description": "A mug of drip coffee with a shot of espresso added for extra strength. A double shot is often called a black eye and a triple a dead eye.",
+      "temperature": "hot",
+      "drinkware": "diner-mug",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Drip coffee",
+          "ml": 210
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "batch-brew",
+        "espresso"
+      ],
+      "origin_country_code": "US",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "nitro-cold-brew",
+      "name": "Nitro cold brew",
+      "description": "Cold brew charged with nitrogen and poured from a tap like stout, giving a cascading pour and a dense, creamy head. Served chilled but without ice, which would break the foam.",
+      "temperature": "cold",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "cold_brew",
+          "name": "Nitro cold brew",
+          "ml": 300
+        },
+        {
+          "ingredient": "coffee_foam",
+          "ml": 40
+        }
+      ],
+      "brew_methods": [
+        "cold-brew"
+      ],
+      "origin_country_code": "US",
+      "xref": {
+        "wikidata": "Q30591413"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "gibraltar",
+      "name": "Gibraltar",
+      "description": "A double espresso topped with a little lightly foamed steamed milk, named after the 135 ml Libbey Gibraltar glass it is served in. Close to a cortado; the glass defines the size.",
+      "temperature": "hot",
+      "drinkware": "gibraltar-glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 60
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 60
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "US",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-breve",
+      "name": "Café breve",
+      "description": "An espresso drink made with steamed half-and-half (half milk, half cream) instead of milk, giving a richer, sweeter and heavier latte-like cup.",
+      "temperature": "hot",
+      "drinkware": "latte-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "steamed_milk",
+          "name": "Steamed half-and-half",
+          "ml": 200
+        },
+        {
+          "ingredient": "milk_foam",
+          "name": "Half-and-half foam",
+          "ml": 20
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "US",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "caramel-macchiato",
+      "name": "Caramel macchiato",
+      "description": "Vanilla syrup and steamed milk with espresso poured on top so it marks the foam, finished with a crosshatch of caramel sauce. Created by Starbucks in 1996 and now copied widely.",
+      "temperature": "hot",
+      "drinkware": "latte-cup",
+      "layers": [
+        {
+          "ingredient": "syrup",
+          "ml": 20,
+          "name": "Vanilla syrup"
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 200
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 30
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "syrup",
+          "ml": 10,
+          "name": "Caramel sauce"
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "US",
+      "xref": {
+        "wikidata": "Q11297280"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "coffee-milk",
+      "name": "Coffee milk",
+      "description": "Cold milk stirred with sweet coffee syrup, made like chocolate milk. It is the official state drink of Rhode Island.",
+      "temperature": "cold",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "syrup",
+          "name": "Coffee syrup",
+          "ml": 30
+        },
+        {
+          "ingredient": "cold_milk",
+          "ml": 240
+        }
+      ],
+      "origin_country_code": "US",
+      "xref": {
+        "wikidata": "Q1042811"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "double-double",
+      "name": "Double-double",
+      "description": "Drip coffee with two portions of cream and two of sugar, Canada's best-known coffee order from Tim Hortons. The coffee is poured over the cream and sugar.",
+      "temperature": "hot",
+      "drinkware": "paper-cup",
+      "layers": [
+        {
+          "ingredient": "cream",
+          "ml": 30
+        },
+        {
+          "ingredient": "sugar",
+          "ml": 10
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Drip coffee",
+          "ml": 290
+        }
+      ],
+      "brew_methods": [
+        "batch-brew"
+      ],
+      "origin_country_code": "CA",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-de-olla",
+      "name": "Café de olla",
+      "description": "Coffee simmered in an earthenware pot with piloncillo (unrefined cane sugar) and cinnamon, sometimes with cloves, anise or orange peel, then strained into clay mugs.",
+      "temperature": "hot",
+      "drinkware": "jarrito-de-barro",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Spiced coffee",
+          "ml": 220
+        }
+      ],
+      "origin_country_code": "MX",
+      "xref": {
+        "wikidata": "Q5739217"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-lechero",
+      "name": "Café lechero",
+      "description": "A glass with an espresso in the bottom, topped up at the table with hot milk poured from a height so it foams. Associated with Gran Café de La Parroquia in Veracruz, where guests tap the glass with a spoon to call the milk.",
+      "temperature": "hot",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 45
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 160
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 20
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "MX",
+      "xref": {
+        "wikidata": "Q141898042"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-cubano",
+      "name": "Café cubano",
+      "aliases": [
+        "Cafecito",
+        "Cuban espresso",
+        "Cuban coffee"
+      ],
+      "description": "A strong dark-roast espresso, usually from a moka pot, sweetened by whipping sugar with the first drops into a pale foam called espumita. Drunk in small cups throughout the day.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Sweetened espresso",
+          "ml": 45
+        },
+        {
+          "ingredient": "coffee_foam",
+          "name": "Espumita",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "moka-pot",
+        "espresso"
+      ],
+      "origin_country_code": "CU",
+      "xref": {
+        "wikidata": "Q4243624"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cortadito",
+      "name": "Cortadito",
+      "description": "A sweetened Cuban espresso cut with about the same amount of steamed milk, finished with a light sugar foam. Smaller and sweeter than a Spanish cortado.",
+      "temperature": "hot",
+      "drinkware": "small-glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Sweetened espresso",
+          "ml": 40
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 40
+        },
+        {
+          "ingredient": "coffee_foam",
+          "name": "Espumita",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "moka-pot",
+        "espresso"
+      ],
+      "origin_country_code": "CU",
+      "xref": {
+        "wikidata": "Q138989772"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "colada",
+      "name": "Colada",
+      "description": "Three to six shots of sweetened Cuban espresso in one small foam cup, handed out with a stack of tiny plastic cups for sharing at work breaks.",
+      "temperature": "hot",
+      "drinkware": "foam-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 105,
+          "name": "Sweetened espresso"
+        },
+        {
+          "ingredient": "coffee_foam",
+          "ml": 10,
+          "name": "Espumita"
+        }
+      ],
+      "brew_methods": [
+        "moka-pot",
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "tinto",
+      "name": "Tinto",
+      "aliases": [
+        "Tintico"
+      ],
+      "description": "Colombia's everyday small black coffee, often fairly light and sweetened with sugar or panela, served in a small cup at home, in offices and from street vendors' flasks.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 70
+        }
+      ],
+      "origin_country_code": "CO",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafezinho",
+      "name": "Cafezinho",
+      "description": "Brazil's small, strong and usually pre-sweetened black coffee, traditionally brewed through a cloth filter (coador de pano) and offered to every guest.",
+      "temperature": "hot",
+      "drinkware": "espresso-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 60
+        }
+      ],
+      "origin_country_code": "BR",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-pingado",
+      "name": "Café pingado",
+      "description": "São Paulo bakery coffee with hot milk, served in the ribbed copo americano glass alongside buttered toast. Most versions are mostly milk with a pour of strong coffee.",
+      "temperature": "hot",
+      "drinkware": "copo-americano",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 60
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 120
+        }
+      ],
+      "origin_country_code": "BR",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "lagrima",
+      "name": "Lágrima",
+      "description": "Argentine café order of a cup of hot milk with just a 'tear' of coffee, the opposite of a cortado. Usually not on the menu but understood in any bar.",
+      "temperature": "hot",
+      "drinkware": "cappuccino-cup",
+      "layers": [
+        {
+          "ingredient": "hot_milk",
+          "ml": 140
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 15
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 15
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AR",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "jebena-buna",
+      "name": "Jebena buna",
+      "aliases": [
+        "Buna",
+        "Bunna",
+        "Ethiopian coffee ceremony coffee"
+      ],
+      "description": "Coffee roasted, ground and boiled in a clay jebena during the Ethiopian and Eritrean coffee ceremony, poured from a height into small handleless cups over three rounds, usually with sugar.",
+      "temperature": "hot",
+      "drinkware": "sini-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 60
+        }
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ethiopian-macchiato",
+      "name": "Macchiato (Ethiopia)",
+      "aliases": [
+        "Makiyato"
+      ],
+      "description": "The everyday café order in Addis Ababa: a small glass of steamed milk with espresso poured through it, leaving bands of milk, coffee and foam. Customers ask for it strong, normal or light.",
+      "temperature": "hot",
+      "drinkware": "small-glass",
+      "layers": [
+        {
+          "ingredient": "steamed_milk",
+          "ml": 70
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "ET",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "arabic-coffee",
+      "name": "Qahwa",
+      "aliases": [
+        "Arabic coffee",
+        "Gahwa",
+        "Qahwa arabiyya",
+        "Saudi coffee"
+      ],
+      "description": "Lightly roasted coffee boiled with cardamom, sometimes saffron or cloves, poured from a dallah into small handleless cups a few sips at a time, usually unsweetened and with dates.",
+      "temperature": "hot",
+      "drinkware": "finjan",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Cardamom coffee",
+          "ml": 30
+        }
+      ],
+      "xref": {
+        "wikidata": "Q1150728"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "qishr",
+      "name": "Qishr",
+      "aliases": [
+        "Gishr",
+        "Geshir",
+        "Kishr"
+      ],
+      "description": "A Yemeni hot drink brewed from dried coffee cherry husks with ginger and sometimes cinnamon. Lighter and sweeter than coffee made from the beans.",
+      "temperature": "hot",
+      "drinkware": "finjan",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 70,
+          "name": "Spiced husk infusion"
+        }
+      ],
+      "origin_country_code": "YE",
+      "xref": {
+        "wikidata": "Q7267922"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-touba",
+      "name": "Café Touba",
+      "description": "Senegalese coffee roasted and ground with grains of Selim (djar) and sometimes cloves, brewed through a filter and sold very sweet by street vendors in tiny cups.",
+      "temperature": "hot",
+      "drinkware": "tasting-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Spiced coffee",
+          "ml": 50
+        }
+      ],
+      "origin_country_code": "SN",
+      "xref": {
+        "wikidata": "Q2756864"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "nous-nous",
+      "name": "Nous nous",
+      "aliases": [
+        "Nus nus",
+        "Noss noss"
+      ],
+      "description": "Morocco's café milk coffee: espresso and steamed milk in roughly equal parts, served in a small glass so the layers show.",
+      "temperature": "hot",
+      "drinkware": "small-glass",
+      "layers": [
+        {
+          "ingredient": "steamed_milk",
+          "ml": 50
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 40
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "MA",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-hafuch",
+      "name": "Café hafuch",
+      "aliases": [
+        "Hafuch",
+        "Upside-down coffee"
+      ],
+      "description": "Israel's standard milky café coffee: steamed milk goes into the cup first and espresso is poured on top, then foam, so the drink is 'upside down' compared with a latte.",
+      "temperature": "hot",
+      "drinkware": "latte-cup",
+      "layers": [
+        {
+          "ingredient": "steamed_milk",
+          "ml": 180
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IL",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "indian-filter-coffee",
+      "name": "Filter kaapi",
+      "aliases": [
+        "Indian filter coffee",
+        "South Indian filter coffee",
+        "Madras filter coffee"
+      ],
+      "description": "South Indian coffee: a thick coffee-chicory decoction dripped through a stacked steel filter, mixed with hot milk and sugar, then poured between tumbler and davara to cool it and raise a froth.",
+      "temperature": "hot",
+      "drinkware": "davara-tumbler",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 40,
+          "name": "Coffee-chicory decoction"
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 100
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 10
+        }
+      ],
+      "origin_country_code": "IN",
+      "xref": {
+        "wikidata": "Q6022264"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "beaten-coffee",
+      "name": "Beaten coffee",
+      "aliases": [
+        "Phenti hui coffee",
+        "Phitti hui coffee"
+      ],
+      "description": "An Indian home-style coffee: instant coffee and sugar beaten with a little water into a pale paste, then topped with hot milk, which raises a thick froth.",
+      "temperature": "hot",
+      "drinkware": "mug",
+      "layers": [
+        {
+          "ingredient": "coffee_foam",
+          "name": "Instant coffee foam",
+          "ml": 30
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 170
+        }
+      ],
+      "origin_country_code": "IN",
+      "xref": {
+        "wikidata": "Q96373309"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ca-phe-den-da",
+      "name": "Cà phê đen đá",
+      "aliases": [
+        "Vietnamese iced black coffee",
+        "Cà phê đá"
+      ],
+      "description": "Strong dark-roast robusta dripped through a phin, usually sweetened with sugar, then poured over ice. The black counterpart of Vietnamese iced milk coffee.",
+      "temperature": "iced",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 150
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Phin coffee",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "phin"
+      ],
+      "origin_country_code": "VN",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ca-phe-trung",
+      "name": "Cà phê trứng",
+      "aliases": [
+        "Egg coffee"
+      ],
+      "description": "Hanoi egg coffee: phin coffee under a thick custard-like foam of egg yolk whipped with sugar and condensed milk. The cup is often kept warm in a bowl of hot water.",
+      "temperature": "hot",
+      "drinkware": "coffee-cup",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Phin coffee",
+          "ml": 40
+        },
+        {
+          "ingredient": "egg_foam",
+          "ml": 50
+        }
+      ],
+      "brew_methods": [
+        "phin"
+      ],
+      "origin_country_code": "VN",
+      "xref": {
+        "wikidata": "Q19892389"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "bac-xiu",
+      "name": "Bạc xỉu",
+      "aliases": [
+        "Saigon white coffee"
+      ],
+      "description": "Saigon's milky iced coffee: condensed milk and fresh milk over ice with only a small pour of phin coffee on top. The name comes from Cantonese for 'white with a little coffee'.",
+      "temperature": "iced",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 30
+        },
+        {
+          "ingredient": "cold_milk",
+          "ml": 80
+        },
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Phin coffee",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "phin"
+      ],
+      "origin_country_code": "VN",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ca-phe-muoi",
+      "name": "Cà phê muối",
+      "aliases": [
+        "Salt coffee",
+        "Salted coffee"
+      ],
+      "description": "Huế salt coffee: phin coffee stirred into condensed milk and topped with a layer of lightly salted whipped cream, which makes the drink taste like salted caramel.",
+      "temperature": "iced",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 20
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Phin coffee",
+          "ml": 50
+        },
+        {
+          "ingredient": "ice",
+          "ml": 80
+        },
+        {
+          "ingredient": "cold_foam",
+          "name": "Salted cream foam",
+          "ml": 40
+        }
+      ],
+      "brew_methods": [
+        "phin"
+      ],
+      "origin_country_code": "VN",
+      "xref": {
+        "wikidata": "Q104155840"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ca-phe-cot-dua",
+      "name": "Cà phê cốt dừa",
+      "aliases": [
+        "Coconut coffee"
+      ],
+      "description": "Hanoi coconut coffee: strong phin coffee under a thick slush of coconut cream blended with condensed milk and ice, popularised by Cộng Cà Phê.",
+      "temperature": "cold",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "name": "Phin coffee",
+          "ml": 50
+        },
+        {
+          "ingredient": "coconut",
+          "name": "Coconut slush",
+          "ml": 180
+        }
+      ],
+      "brew_methods": [
+        "phin"
+      ],
+      "origin_country_code": "VN",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "oliang",
+      "name": "Oliang",
+      "aliases": [
+        "Thai iced coffee",
+        "Oleang"
+      ],
+      "description": "Thai iced black coffee brewed from a dark mix of robusta with roasted grains and seeds such as corn, soybean and sesame, steeped in a cloth sock, sweetened and poured over ice.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 150
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Oliang",
+          "ml": 150
+        }
+      ],
+      "origin_country_code": "TH",
+      "xref": {
+        "wikidata": "Q4919047"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kafae-yen",
+      "name": "Kafae yen",
+      "aliases": [
+        "Thai iced milk coffee"
+      ],
+      "description": "Thai iced milk coffee: sock-brewed oliang sweetened with condensed milk, poured over ice and topped with evaporated or fresh milk.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 30
+        },
+        {
+          "ingredient": "ice",
+          "ml": 150
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Oliang",
+          "ml": 120
+        },
+        {
+          "ingredient": "evaporated_milk",
+          "ml": 30
+        }
+      ],
+      "origin_country_code": "TH",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kopi",
+      "name": "Kopi",
+      "aliases": [
+        "Nanyang coffee"
+      ],
+      "description": "Nanyang coffee of Malaysia and Singapore: robusta roasted with sugar and margarine, brewed through a cloth sock and served with condensed milk in a thick cup and saucer.",
+      "temperature": "hot",
+      "drinkware": "kopitiam-cup",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 30
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Kopi",
+          "ml": 130
+        }
+      ],
+      "xref": {
+        "wikidata": "Q6431091"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kopi-o",
+      "name": "Kopi-O",
+      "aliases": [
+        "Kopi O",
+        "Kopi-O kosong (no sugar)"
+      ],
+      "description": "Black kopi with sugar, from the Hokkien word for black. Kopi-O kosong is the same without sugar.",
+      "temperature": "hot",
+      "drinkware": "kopitiam-cup",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 10
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Kopi",
+          "ml": 150
+        }
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kopi-c",
+      "name": "Kopi-C",
+      "aliases": [
+        "Kopi C",
+        "Kopi si"
+      ],
+      "description": "Kopi with evaporated milk and sugar instead of condensed milk, lighter in sweetness and creamier in body.",
+      "temperature": "hot",
+      "drinkware": "kopitiam-cup",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 10
+        },
+        {
+          "ingredient": "evaporated_milk",
+          "ml": 30
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 120,
+          "name": "Kopi"
+        }
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kopi-peng",
+      "name": "Kopi peng",
+      "aliases": [
+        "Kopi ais"
+      ],
+      "description": "Iced kopi: sock-brewed coffee with condensed milk poured over ice. 'Peng' is Hokkien for ice and can be added to any kopi order.",
+      "temperature": "iced",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 30
+        },
+        {
+          "ingredient": "coffee",
+          "name": "Kopi",
+          "ml": 120
+        },
+        {
+          "ingredient": "ice",
+          "ml": 100
+        }
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ipoh-white-coffee",
+      "name": "Ipoh white coffee",
+      "aliases": [
+        "White coffee"
+      ],
+      "description": "Coffee from beans roasted with palm-oil margarine but no sugar, giving a lighter roast, served with condensed milk. 'White' refers to the roast and milk, not the beans.",
+      "temperature": "hot",
+      "drinkware": "kopitiam-cup",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 30
+        },
+        {
+          "ingredient": "coffee",
+          "name": "White coffee",
+          "ml": 130
+        }
+      ],
+      "origin_country_code": "MY",
+      "xref": {
+        "wikidata": "Q2580257"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kopi-tubruk",
+      "name": "Kopi tubruk",
+      "aliases": [
+        "Kopi selem"
+      ],
+      "description": "Indonesian coffee made by pouring boiling water straight onto fine grounds and sugar in a glass, without filtering. The grounds settle and the coffee is sipped slowly from above them.",
+      "temperature": "hot",
+      "drinkware": "tumbler",
+      "layers": [
+        {
+          "ingredient": "sugar",
+          "ml": 10
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 180
+        }
+      ],
+      "origin_country_code": "ID",
+      "xref": {
+        "wikidata": "Q4211199"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "es-kopi-susu-gula-aren",
+      "name": "Es kopi susu gula aren",
+      "aliases": [
+        "Kopi susu gula aren",
+        "Kopi susu kekinian"
+      ],
+      "description": "Indonesia's modern iced milk coffee: palm sugar syrup and fresh milk over ice, topped with espresso. Spread from Jakarta coffee kiosks from 2016.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "syrup",
+          "name": "Palm sugar syrup",
+          "ml": 25
+        },
+        {
+          "ingredient": "cold_milk",
+          "ml": 150
+        },
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "ID",
+      "xref": {
+        "wikidata": "Q97233158"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "yuenyeung",
+      "name": "Yuenyeung",
+      "aliases": [
+        "Yuanyang",
+        "Coffee with tea",
+        "Kopi cham"
+      ],
+      "description": "Hong Kong café drink of about three parts coffee to seven parts milk tea, made strong with black tea and evaporated milk, served hot in a thick cup or iced.",
+      "temperature": "hot",
+      "drinkware": "hk-milk-tea-cup",
+      "layers": [
+        {
+          "ingredient": "evaporated_milk",
+          "ml": 40
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 65
+        },
+        {
+          "ingredient": "tea",
+          "name": "Black tea",
+          "ml": 115
+        }
+      ],
+      "origin_country_code": "HK",
+      "xref": {
+        "wikidata": "Q2748300"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "dalgona-coffee",
+      "name": "Dalgona coffee",
+      "aliases": [
+        "Whipped coffee",
+        "Hand-beaten coffee"
+      ],
+      "description": "Equal parts instant coffee, sugar and hot water whipped into a thick foam and spooned onto cold milk. Named in South Korea in 2020 after a honeycomb toffee.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 60
+        },
+        {
+          "ingredient": "cold_milk",
+          "ml": 180
+        },
+        {
+          "ingredient": "coffee_foam",
+          "name": "Whipped coffee",
+          "ml": 60
+        }
+      ],
+      "xref": {
+        "wikidata": "Q89638559"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "japanese-iced-coffee",
+      "name": "Aisu kōhī",
+      "aliases": [
+        "Japanese iced coffee",
+        "Flash brew"
+      ],
+      "description": "Japanese iced coffee brewed hot by pour-over straight onto ice, using less water to allow for melting, so it keeps the aroma and brightness of hot coffee. Often served with gum syrup and milk.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 200
+        }
+      ],
+      "brew_methods": [
+        "japanese-iced"
+      ],
+      "origin_country_code": "JP",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "description": "A Melbourne coffee of a double ristretto with steamed milk in a cup of about 150 ml, roughly three-quarters the size of a flat white, so the coffee comes through more.",
+      "temperature": "hot",
+      "drinkware": "cappuccino-cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "name": "Double ristretto",
+          "ml": 40
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 90
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "ristretto"
+      ],
+      "origin_country_code": "AU",
+      "xref": {
+        "wikidata": "Q140068668"
+      },
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "australian-iced-coffee",
+      "name": "Iced coffee (Australian café style)",
+      "aliases": [
+        "Aussie iced coffee"
+      ],
+      "description": "An Australian and New Zealand café iced coffee: espresso over cold milk with a scoop of vanilla ice cream and a cap of whipped cream, served with a spoon and straw.",
+      "temperature": "iced",
+      "drinkware": "tall-glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 50
+        },
+        {
+          "ingredient": "ice_cream",
+          "ml": 70
+        },
+        {
+          "ingredient": "cold_milk",
+          "ml": 160
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
       "checked_at": "2026-12-23T09:00:00Z"
     }
   ]

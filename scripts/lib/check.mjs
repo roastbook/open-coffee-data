@@ -157,6 +157,17 @@ function checkEquipment(record, ids, where, err) {
   for (const method of record.brew_methods ?? []) if (!methods.has(method)) err(where, `brew_methods: ${method} is not a brew method id`);
 }
 
+function checkDrinkware(record, where, err) {
+  if (record.foot === "stem" && !record.dimensions.stem_height_mm) err(where, "dimensions: stem_height_mm is required when foot is stem");
+}
+
+function checkCoffeeDrink(record, ids, where, err) {
+  const vessel = ids.get("drinkware")?.get(record.drinkware)?.record;
+  if (!vessel) return err(where, `drinkware: ${record.drinkware} is not a drinkware id`);
+  const total = record.layers.reduce((sum, l) => sum + l.ml, 0);
+  if (total > vessel.capacity_ml) err(where, `layers add up to ${total} ml, more than the ${vessel.capacity_ml} ml ${record.drinkware} holds`);
+}
+
 function checkPourPattern(record, ids, where, err) {
   const own = ids.get("pour-patterns");
   const kindOf = (id) => own.get(id)?.record.kind;
@@ -197,6 +208,8 @@ function checkReferences(ids, err, warn) {
       }
       if (family === "equipment" || family === "distribution-methods" || family === "coffee-drinks") checkEquipment(record, ids, where, err);
       if (family === "pour-patterns") checkPourPattern(record, ids, where, err);
+      if (family === "coffee-drinks") checkCoffeeDrink(record, ids, where, err);
+      if (family === "drinkware") checkDrinkware(record, where, err);
     }
   }
 }

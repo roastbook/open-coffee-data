@@ -33,10 +33,11 @@ Browse it in the [Data Explorer](https://data.roastbook.coffee/): a map and a ta
 | Not specialty | 0 |
 | Cities | 0 |
 | Brew methods | 21 |
-| Coffee drinks | 33 |
+| Coffee drinks | 125 |
+| Drinkware | 34 |
 | Pour recipes | 37 |
 | Distribution methods | 7 |
-| Schema version | `brew-methods 0.4.0, coffee-drinks 0.5.2, distribution-methods 0.5.1, pour-patterns 0.5.1` |
+| Schema version | `brew-methods 0.4.0, coffee-drinks 0.6.0, distribution-methods 0.5.1, drinkware 0.6.0, pour-patterns 0.5.1` |
 
 <!-- stats:end -->
 
