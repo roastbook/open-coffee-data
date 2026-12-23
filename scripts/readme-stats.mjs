@@ -16,6 +16,7 @@ export function statsBlock(files) {
   for (const p of places) tiers[p.specialty_tier] = (tiers[p.specialty_tier] ?? 0) + 1;
   const cities = [...new Set(places.map((p) => `${p._country_code}/${p._city}`))];
   const brew = files.filter((f) => f.family === "brew-methods").reduce((n, f) => n + f.records.length, 0);
+  const drinks = files.filter((f) => f.family === "coffee-drinks").reduce((n, f) => n + f.records.length, 0);
   const pour = files.filter((f) => f.family === "pour-patterns").flatMap((f) => f.records);
   const distribution = files.filter((f) => f.family === "distribution-methods").reduce((n, f) => n + f.records.length, 0);
   const rows = [
@@ -25,6 +26,7 @@ export function statsBlock(files) {
     ["Not specialty", tiers.none],
     ["Cities", cities.length],
     ...(brew ? [["Brew methods", brew]] : []),
+    ...(drinks ? [["Coffee drinks", drinks]] : []),
     ...(pour.length ? [["Pour recipes", pour.filter((p) => p.kind === "recipe").length]] : []),
     ...(distribution ? [["Distribution methods", distribution]] : []),
     // No dataset version here: it is the release tag and would make this block stale after every release.

@@ -1,0 +1,817 @@
+{
+  "$schema": "https://schema.roastbook.coffee/coffee-drinks/coffee-drinks.schema.v0.5.2.json",
+  "meta": {
+    "licence": "CDLA-Permissive-2.0"
+  },
+  "coffee_drinks": [
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "aliases": [
+        "Caffè",
+        "Doppio"
+      ],
+      "description": "A short, concentrated shot brewed under pressure, topped with a thin layer of crema. Every other espresso drink here starts from it. A double shot from about 18 g of coffee gives roughly 36 g in the cup.",
+      "temperature": "hot",
+      "vessel": "demitasse",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "ristretto",
+      "name": "Ristretto",
+      "description": "An espresso stopped early, with about half the water, so the shot is shorter, thicker and usually sweeter and less bitter than a full espresso.",
+      "temperature": "hot",
+      "vessel": "demitasse",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 20
+        }
+      ],
+      "brew_methods": [
+        "ristretto"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "lungo",
+      "name": "Lungo",
+      "description": "An espresso run longer, with about twice the water pushed through the same coffee. It is larger and lighter in body than an espresso and often more bitter, because more is extracted from the grounds.",
+      "temperature": "hot",
+      "vessel": "demitasse",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 70
+        }
+      ],
+      "brew_methods": [
+        "lungo"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "espresso-macchiato",
+      "name": "Espresso macchiato",
+      "aliases": [
+        "Macchiato",
+        "Caffè macchiato"
+      ],
+      "description": "An espresso marked with a spoonful of milk foam on top. Only a little milk is added, so it still tastes mostly of the shot.",
+      "temperature": "hot",
+      "vessel": "demitasse",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 15
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "espresso-con-panna",
+      "name": "Espresso con panna",
+      "aliases": [
+        "Café Viennois"
+      ],
+      "description": "An espresso topped with a spoonful of sweetened whipped cream, which you sip the coffee through.",
+      "temperature": "hot",
+      "vessel": "demitasse",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cortado",
+      "name": "Cortado",
+      "aliases": [
+        "Gibraltar"
+      ],
+      "description": "An espresso cut with a similar or slightly larger amount of steamed milk that has very little foam, served in a small glass of about 120 ml. Smoother than a macchiato, stronger than a flat white.",
+      "temperature": "hot",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 80
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "ES",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "piccolo",
+      "name": "Piccolo",
+      "aliases": [
+        "Piccolo latte"
+      ],
+      "description": "A ristretto topped with silky steamed milk in a small glass, like a tiny latte. The short shot keeps the coffee noticeable through the milk.",
+      "temperature": "hot",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 20
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 60
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "ristretto"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "flat-white",
+      "name": "Flat white",
+      "description": "A double espresso with steamed milk textured to a thin, glossy layer of microfoam, served in a cup of about 160 ml. Less milk and foam than a latte, so the coffee tastes stronger.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 110
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 10
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino",
+      "description": "Espresso with steamed milk and a thick cap of milk foam, roughly a third of each by volume. The foam makes it feel lighter and airier than a latte of the same size.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 60
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "caffe-latte",
+      "name": "Caffè latte",
+      "aliases": [
+        "Latte"
+      ],
+      "description": "Espresso with plenty of steamed milk and a thin layer of foam on top. The mildest of the classic milk drinks, often served in a glass or a large cup.",
+      "temperature": "hot",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 190
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 20
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "latte-macchiato",
+      "name": "Latte macchiato",
+      "description": "Steamed milk in a tall glass, marked by an espresso poured in on top. Because the hot coffee is lighter than the milk and heavier than the foam, it settles between them and the drink shows three layers.",
+      "temperature": "hot",
+      "vessel": "tall_glass",
+      "layers": [
+        {
+          "ingredient": "steamed_milk",
+          "ml": 180
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "caffe-mocha",
+      "name": "Caffè mocha",
+      "aliases": [
+        "Mocha",
+        "Mochaccino"
+      ],
+      "description": "A latte with chocolate: chocolate sauce in the bottom of the cup, espresso stirred into it, then steamed milk. Often finished with whipped cream instead of foam.",
+      "temperature": "hot",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "chocolate",
+          "ml": 25
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 150
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 20
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "aliases": [
+        "Caffè americano"
+      ],
+      "description": "An espresso lengthened with hot water poured on top, giving a cup about the strength of filter coffee but with an espresso's flavour.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "water",
+          "ml": 150
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "long-black",
+      "name": "Long black",
+      "description": "Hot water first, then a double espresso poured on top. It is smaller than an americano and the crema stays on the surface because the shot is not hit by the water.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "water",
+          "ml": 100
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kleiner-brauner",
+      "name": "Kleiner Brauner",
+      "description": "A single Mokka, as Vienna calls espresso, with a splash of milk or cream. Cafés often bring the milk in a small jug on the side so you can add as much as you like.",
+      "temperature": "hot",
+      "vessel": "demitasse",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 15
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "grosser-brauner",
+      "name": "Großer Brauner",
+      "aliases": [
+        "Grosser Brauner"
+      ],
+      "description": "A double Mokka with a splash of milk or cream, served in a larger cup. The coffee stays strong and dark; the milk only softens the edges.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 60
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "verlaengerter",
+      "name": "Verlängerter",
+      "aliases": [
+        "Verlaengerter"
+      ],
+      "description": "A single Mokka lengthened with about twice as much hot water, so it is milder and longer but still close to espresso. Vienna's answer to the americano, usually served with milk on the side.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "water",
+          "ml": 70
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "wiener-melange",
+      "name": "Wiener Melange",
+      "aliases": [
+        "Melange"
+      ],
+      "description": "Vienna's everyday milk coffee: a single Mokka with steamed milk and a cap of foam in a large cup. Close to a cappuccino but usually milder and milkier.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 90
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "franziskaner",
+      "name": "Franziskaner",
+      "description": "A Wiener Melange topped with whipped cream instead of milk foam. The cream melts slowly into the milky coffee as you drink.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 90
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 50
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "kaffee-verkehrt",
+      "name": "Kaffee verkehrt",
+      "description": "Literally 'coffee the wrong way round': more milk than coffee, often served in a glass. Milder than a Melange, closer to a latte.",
+      "temperature": "hot",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 30
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 120
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "einspaenner",
+      "name": "Einspänner",
+      "aliases": [
+        "Einspaenner"
+      ],
+      "description": "A double Mokka in a glass under a thick layer of whipped cream. You sip the hot, strong coffee through the cold, sweet cream.",
+      "temperature": "hot",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 60
+        },
+        {
+          "ingredient": "whipped_cream",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "AT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "filter-coffee",
+      "name": "Filter coffee",
+      "aliases": [
+        "Drip coffee",
+        "Black coffee",
+        "Brewed coffee"
+      ],
+      "description": "Coffee brewed by letting hot water flow through or steep in ground coffee, by hand or in a machine, and served black. Lighter in body than espresso, with room for clear, delicate flavours.",
+      "temperature": "hot",
+      "vessel": "mug",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 250
+        }
+      ],
+      "brew_methods": [
+        "pour-over",
+        "batch-brew"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-au-lait",
+      "name": "Café au lait",
+      "aliases": [
+        "Milchkaffee"
+      ],
+      "description": "Strong brewed coffee and hot milk in about equal parts, traditionally in a wide bowl at breakfast. Unlike a latte it starts from brewed coffee rather than espresso.",
+      "temperature": "hot",
+      "vessel": "bowl",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 150
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 150
+        }
+      ],
+      "origin_country_code": "FR",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-con-leche",
+      "name": "Café con leche",
+      "description": "Espresso topped up with about as much hot milk again, the standard breakfast coffee in Spain. Stronger and less foamy than a latte.",
+      "temperature": "hot",
+      "vessel": "cup",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "hot_milk",
+          "ml": 100
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "ES",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cafe-bombon",
+      "name": "Café bombón",
+      "aliases": [
+        "Bombón"
+      ],
+      "description": "Espresso poured over sweetened condensed milk in a small glass, so the two sit in separate layers until you stir them. Very sweet and rich.",
+      "temperature": "hot",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 30
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "ES",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "galao",
+      "name": "Galão",
+      "description": "Portugal's tall milk coffee: espresso with about three times as much foamed milk, served in a tall glass. Mild and milky, similar to a latte.",
+      "temperature": "hot",
+      "vessel": "tall_glass",
+      "layers": [
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        },
+        {
+          "ingredient": "steamed_milk",
+          "ml": 150
+        },
+        {
+          "ingredient": "milk_foam",
+          "ml": 30
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "PT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "turkish-coffee",
+      "name": "Turkish coffee",
+      "description": "Very finely ground coffee simmered with water, and often sugar, in a small pot called a cezve. It is poured unfiltered, so the grounds settle at the bottom of the cup. Thick, strong and topped with a light foam.",
+      "temperature": "hot",
+      "vessel": "demitasse",
+      "layers": [
+        {
+          "ingredient": "coffee",
+          "ml": 60
+        }
+      ],
+      "brew_methods": [
+        "cezve"
+      ],
+      "origin_country_code": "TR",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "affogato",
+      "name": "Affogato",
+      "aliases": [
+        "Affogato al caffè"
+      ],
+      "description": "A scoop of vanilla ice cream drowned in a freshly pulled espresso, eaten with a spoon as it melts. Halfway between a dessert and a coffee.",
+      "temperature": "hot",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "ice_cream",
+          "ml": 70
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "origin_country_code": "IT",
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "iced-latte",
+      "name": "Iced latte",
+      "description": "Espresso poured over ice and cold milk. Without steaming there is no foam, and the cold keeps the milk tasting sweet and fresh.",
+      "temperature": "iced",
+      "vessel": "tall_glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "cold_milk",
+          "ml": 150
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "iced-americano",
+      "name": "Iced americano",
+      "description": "An espresso poured over ice and cold water. A quick iced black coffee that keeps the espresso's flavour.",
+      "temperature": "iced",
+      "vessel": "tall_glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "water",
+          "ml": 120
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "espresso-tonic",
+      "name": "Espresso tonic",
+      "description": "An espresso poured slowly onto tonic water and ice, so it floats on top before mixing. Bitter, bright and fizzy; fruity espresso works especially well.",
+      "temperature": "iced",
+      "vessel": "tall_glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "tonic_water",
+          "ml": 120
+        },
+        {
+          "ingredient": "espresso",
+          "ml": 36
+        }
+      ],
+      "brew_methods": [
+        "espresso"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "cold-brew",
+      "name": "Cold brew",
+      "description": "Coarse coffee steeped in cold water for many hours, filtered and served over ice. It tastes smooth and less sharp than hot-brewed coffee, often with chocolatey notes.",
+      "temperature": "iced",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "ice",
+          "ml": 100
+        },
+        {
+          "ingredient": "cold_brew",
+          "ml": 150
+        }
+      ],
+      "brew_methods": [
+        "cold-brew"
+      ],
+      "checked_at": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "vietnamese-iced-coffee",
+      "name": "Vietnamese iced coffee",
+      "aliases": [
+        "Cà phê sữa đá"
+      ],
+      "description": "Dark, strong coffee dripped through a phin filter onto sweetened condensed milk, stirred and poured over ice. Sweet, rich and very strong.",
+      "temperature": "iced",
+      "vessel": "glass",
+      "layers": [
+        {
+          "ingredient": "condensed_milk",
+          "ml": 30
+        },
+        {
+          "ingredient": "coffee",
+          "ml": 60
+        },
+        {
+          "ingredient": "ice",
+          "ml": 100
+        }
+      ],
+      "brew_methods": [
+        "phin"
+      ],
+      "origin_country_code": "VN",
+      "checked_at": "2026-12-23T09:00:00Z"
+    }
+  ]
+}
