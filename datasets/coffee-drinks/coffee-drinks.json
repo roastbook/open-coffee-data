@@ -388,19 +388,17 @@
     {
       "id": "kleiner-brauner",
       "name": "Kleiner Brauner",
-      "description": "A single Mokka, as Vienna calls espresso, with a splash of cream (Obers) or milk. Cafés often bring the cream in a small jug so you can add as much as you like.",
+      "description": "A single espresso with a splash of cream or milk. Cafés often bring the cream in a small jug so you can add as much as you like.",
       "temperature": "hot",
       "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30,
-          "name": "Mokka"
+          "ml": 30
         },
         {
           "ingredient": "cream",
-          "ml": 15,
-          "name": "Obers"
+          "ml": 15
         }
       ],
       "brew_methods": [
@@ -415,19 +413,18 @@
       "aliases": [
         "Grosser Brauner"
       ],
-      "description": "A double Mokka with a splash of cream (Obers) or milk, served in a larger cup. The coffee stays strong and dark; the cream only softens the edges.",
+      "description": "A double espresso with a splash of cream or milk, served in a larger cup. The coffee stays strong and dark; the cream only softens the edges.",
       "temperature": "hot",
       "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
           "ml": 60,
-          "name": "Double Mokka"
+          "name": "Double espresso"
         },
         {
           "ingredient": "cream",
-          "ml": 30,
-          "name": "Obers"
+          "ml": 30
         }
       ],
       "brew_methods": [
@@ -442,14 +439,13 @@
       "aliases": [
         "Verlaengerter"
       ],
-      "description": "A single Mokka lengthened with hot water, so it is milder and longer but still close to espresso. Vienna's answer to the americano, usually served with milk on the side.",
+      "description": "A single espresso lengthened with hot water, milder and longer than a plain shot. Vienna's answer to the americano, usually served with milk on the side.",
       "temperature": "hot",
       "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30,
-          "name": "Mokka"
+          "ml": 30
         },
         {
           "ingredient": "water",
@@ -468,14 +464,13 @@
       "aliases": [
         "Melange"
       ],
-      "description": "Vienna's everyday milk coffee: a single Mokka with steamed milk and a cap of foam in a large cup. Close to a cappuccino but usually milder and milkier.",
+      "description": "Vienna's everyday milk coffee: a single espresso with steamed milk and a cap of foam in a large cup. Close to a cappuccino but usually milder and milkier.",
       "temperature": "hot",
       "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30,
-          "name": "Mokka"
+          "ml": 30
         },
         {
           "ingredient": "steamed_milk",
@@ -504,8 +499,7 @@
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 30,
-          "name": "Mokka"
+          "ml": 30
         },
         {
           "ingredient": "steamed_milk",
@@ -534,8 +528,7 @@
       "layers": [
         {
           "ingredient": "espresso",
-          "ml": 60,
-          "name": "Mokka"
+          "ml": 60
         },
         {
           "ingredient": "steamed_milk",
@@ -558,14 +551,14 @@
       "aliases": [
         "Einspaenner"
       ],
-      "description": "A double Mokka in a glass under a thick layer of whipped cream. You sip the hot, strong coffee through the cold, sweet cream.",
+      "description": "A double espresso in a glass under a thick layer of whipped cream. You sip the hot, strong coffee through the cold, sweet cream.",
       "temperature": "hot",
       "drinkware": "einspaenner-glass",
       "layers": [
         {
           "ingredient": "espresso",
           "ml": 60,
-          "name": "Double Mokka"
+          "name": "Double espresso"
         },
         {
           "ingredient": "whipped_cream",
@@ -884,7 +877,7 @@
         {
           "ingredient": "coffee",
           "ml": 60,
-          "name": "Phin coffee"
+          "name": "Phin filter coffee"
         },
         {
           "ingredient": "ice",
@@ -1159,13 +1152,12 @@
         "Kleiner Mokka",
         "Mokka"
       ],
-      "description": "Vienna's name for a single espresso, served black in a small cup on a tray with a glass of water. The base from which the Brauner, Verlängerter and Melange are built.",
+      "description": "Vienna's name for a single espresso, also called a Mokka, served black in a small cup on a tray with a glass of water. The base from which the Brauner, Verlängerter and Melange are built.",
       "temperature": "hot",
       "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "name": "Mokka",
           "ml": 30
         }
       ],
@@ -1183,13 +1175,13 @@
         "Großer Mokka",
         "Doppelmokka"
       ],
-      "description": "A double Mokka served black in a larger cup, the standard strong black coffee of a Viennese coffee house.",
+      "description": "A double espresso served black in a larger cup, the standard strong black coffee of a Viennese coffee house.",
       "temperature": "hot",
       "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "name": "Double Mokka",
+          "name": "Double espresso",
           "ml": 60
         }
       ],
@@ -1202,18 +1194,16 @@
     {
       "id": "kapuziner",
       "name": "Kapuziner",
-      "description": "A small black Mokka darkened with just a few drops of cream, named after the brown habit of the Capuchin friars. Some cafés top it with whipped cream and cocoa instead.",
+      "description": "A single espresso darkened with just a few drops of cream, named after the brown habit of the Capuchin friars. Some cafés top it with whipped cream and cocoa instead.",
       "temperature": "hot",
       "drinkware": "espresso-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "name": "Mokka",
           "ml": 30
         },
         {
           "ingredient": "cream",
-          "name": "Obers",
           "ml": 10
         }
       ],
@@ -1232,7 +1222,7 @@
       "aliases": [
         "Fiakerkaffee"
       ],
-      "description": "A strong Mokka in a glass with sugar and a shot of rum, slivovitz or kirsch, often under whipped cream. Named after Vienna's cab drivers, who drank it to stay warm.",
+      "description": "A strong espresso in a glass with sugar and a shot of rum, slivovitz or kirsch, often under whipped cream. Named after Vienna's cab drivers, who drank it to stay warm.",
       "temperature": "hot",
       "drinkware": "einspaenner-glass",
       "layers": [
@@ -1242,7 +1232,6 @@
         },
         {
           "ingredient": "espresso",
-          "name": "Mokka",
           "ml": 60
         },
         {
@@ -1264,13 +1253,13 @@
     {
       "id": "maria-theresia",
       "name": "Maria Theresia",
-      "description": "A Viennese coffee with orange liqueur: a double Mokka with a measure of orange liqueur, usually finished with whipped cream and sometimes coloured sugar sprinkles.",
+      "description": "A Viennese coffee with orange liqueur: a double espresso with a measure of orange liqueur, usually finished with whipped cream and sometimes coloured sugar sprinkles.",
       "temperature": "hot",
       "drinkware": "cappuccino-cup",
       "layers": [
         {
           "ingredient": "espresso",
-          "name": "Double Mokka",
+          "name": "Double espresso",
           "ml": 60
         },
         {
@@ -1464,7 +1453,7 @@
       "layers": [
         {
           "ingredient": "espresso",
-          "name": "Café crème",
+          "name": "Long espresso",
           "ml": 100
         },
         {
@@ -1502,7 +1491,7 @@
         },
         {
           "ingredient": "spirit",
-          "name": "Träsch",
+          "name": "Fruit brandy",
           "ml": 30
         }
       ],
@@ -1526,7 +1515,7 @@
         {
           "ingredient": "spirit",
           "ml": 35,
-          "name": "Pflümli"
+          "name": "Plum brandy"
         },
         {
           "ingredient": "coffee",
@@ -1953,7 +1942,7 @@
         },
         {
           "ingredient": "spirit",
-          "name": "Aguardente",
+          "name": "Pomace brandy",
           "ml": 10
         }
       ],
@@ -2068,7 +2057,6 @@
         },
         {
           "ingredient": "cold_foam",
-          "name": "Afrógala",
           "ml": 80
         }
       ],
@@ -2577,7 +2565,7 @@
         },
         {
           "ingredient": "coffee_foam",
-          "name": "Espumita",
+          "name": "Sugar foam",
           "ml": 10
         }
       ],
@@ -2609,7 +2597,7 @@
         },
         {
           "ingredient": "coffee_foam",
-          "name": "Espumita",
+          "name": "Sugar foam",
           "ml": 10
         }
       ],
@@ -2638,7 +2626,7 @@
         {
           "ingredient": "coffee_foam",
           "ml": 10,
-          "name": "Espumita"
+          "name": "Sugar foam"
         }
       ],
       "brew_methods": [
@@ -2976,7 +2964,7 @@
         },
         {
           "ingredient": "coffee",
-          "name": "Phin coffee",
+          "name": "Phin filter coffee",
           "ml": 60
         }
       ],
@@ -2998,7 +2986,7 @@
       "layers": [
         {
           "ingredient": "coffee",
-          "name": "Phin coffee",
+          "name": "Phin filter coffee",
           "ml": 40
         },
         {
@@ -3039,7 +3027,7 @@
         },
         {
           "ingredient": "coffee",
-          "name": "Phin coffee",
+          "name": "Phin filter coffee",
           "ml": 30
         }
       ],
@@ -3066,7 +3054,7 @@
         },
         {
           "ingredient": "coffee",
-          "name": "Phin coffee",
+          "name": "Phin filter coffee",
           "ml": 50
         },
         {
@@ -3100,7 +3088,7 @@
       "layers": [
         {
           "ingredient": "coffee",
-          "name": "Phin coffee",
+          "name": "Phin filter coffee",
           "ml": 50
         },
         {
@@ -3132,7 +3120,7 @@
         },
         {
           "ingredient": "coffee",
-          "name": "Oliang",
+          "name": "Coffee and grain brew",
           "ml": 150
         }
       ],
@@ -3162,7 +3150,7 @@
         },
         {
           "ingredient": "coffee",
-          "name": "Oliang",
+          "name": "Coffee and grain brew",
           "ml": 120
         },
         {
@@ -3189,7 +3177,7 @@
         },
         {
           "ingredient": "coffee",
-          "name": "Kopi",
+          "name": "Sock-brewed coffee",
           "ml": 130
         }
       ],
@@ -3215,7 +3203,7 @@
         },
         {
           "ingredient": "coffee",
-          "name": "Kopi",
+          "name": "Sock-brewed coffee",
           "ml": 150
         }
       ],
@@ -3243,7 +3231,7 @@
         {
           "ingredient": "coffee",
           "ml": 120,
-          "name": "Kopi"
+          "name": "Sock-brewed coffee"
         }
       ],
       "checked_at": "2026-12-23T09:00:00Z"
@@ -3264,7 +3252,7 @@
         },
         {
           "ingredient": "coffee",
-          "name": "Kopi",
+          "name": "Sock-brewed coffee",
           "ml": 120
         },
         {
